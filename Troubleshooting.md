@@ -2,7 +2,10 @@ _NOTE: This section is not related to G-Helper anyhow, but since people often co
 
 ### Hardware reset / CMOS reset
 All Asus laptops have an option to do a hardware reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up wifi/bt adapter if it hangs for some reason, etc.). 
-Turn OFF laptop. Press and hold the "power" button for 30-40 seconds. Then boot normally (it will take a bit longer to boot)
+
+1. Turn OFF laptop
+2. Press and hold the "power" button for 30-40 seconds
+3. Then boot normally (it will take a bit longer to boot)
 
 ### Resetting windows power plan to defaults
 Copy and paste the command below into Windows Terminal or Powershell as Admininstrator
