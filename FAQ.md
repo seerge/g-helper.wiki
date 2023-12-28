@@ -1,23 +1,24 @@
 ### How do I stop the Armoury Crate install popup appearing every time I press the M4 / Rog key?
-Stop ``ArmouryCrateControlInterface`` service under windows Services app or you can stop all asus services from ``Extra`` -> ``Stop services``
+Stop all asus services from ``Extra`` -> ``Stop services`` or stop ``ArmouryCrateControlInterface`` under windows Services app
+
+### How does G-helper control my fan speeds?
+**It doesn't.** Your firmware / BIOS controls them in real-time. Armoury also doesn't control fans in real time anyhow.
+
+What G-helper can do - is (optionally) set a custom fan profile to the current performance mode consisting of 8 pairs of temperature + fan speed % via the same endpoint Armoury seems to use. How it will be interpreted - is still up to the firmware.
 
 ### Battery charge limiter is not working
 It could be that Asus services are overwriting this limit after. You may want to stop them by clicking "Stop" in the Asus Services section (under Extra). 
+
 Please note: For some devices not every charge limit % may be working. Some models support only 80% limit, so try to set standard **80%** to be sure.
 
 ###  I don't see GPU modes section 
-Some older models (for example G14 2020) don't support disabling GPU on hardware level, therefore GPU section makes no sense for them and will be hidden
+Older models (for example G14 2020) don't support disabling GPU on hardware level, therefore GPU section makes no sense for them and will be hidden
 
 ### Why is Ultimate GPU mode not available on my laptop?
 Ultimate mode is supported (by hardware) only on 2022+ models
 
 ### Should I apply custom power limits (PPT) and fan curves?
 You don't have to, it's purely optional. From my experience built in (in BIOS) performance modes work well. Limit your power or apply custom fan curves only if you have issues. As soon as you click Apply in the ``Fans + Power`` section BIOS will consider your fan curve as "custom"! (no matter if you modified it or not)
-
-### How does G-helper control my fan speeds?
-**It doesn't.** Your firmware / BIOS controls them in real-time. Armoury also doesn't control fans in real time anyhow.
-
-What G-helper can do - is (optionally) set a custom fan profile to the current performance mode consisting of 8 pairs of temperature + fan speed % via the same endpoint Armoury seems to use. How it will be interpreted - is still up to the firmware.
 
 ### How do I change fan % to fan RPM?
 Click on them
