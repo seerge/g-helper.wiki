@@ -1,4 +1,5 @@
-_GENERAL NOTE: "Power user" settings require editing config located at_ ``%AppData%\GHelper\config.json``. 
+## General Note
+"Power user" settings require editing config located at  ``%AppData%\GHelper\config.json``. 
 
 - Quit G-Helper
 - Make your changes / additions co ``config.json``
