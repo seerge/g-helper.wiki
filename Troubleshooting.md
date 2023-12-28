@@ -5,7 +5,7 @@ All Asus laptops have an option to do a hardware reset that can be handy sometim
 Turn OFF laptop. Press and hold the "power" button for 30-40 seconds. Then boot normally (it will take a bit longer to boot)
 
 ### Resetting windows power plan to defaults
-Copy and paste the command below into Windows Terminal or Powershell, and press Enter. 
+Copy and paste the command below into Windows Terminal or Powershell as Admininstrator
 ```
 powercfg -restoredefaultschemes​
 ```
@@ -16,7 +16,7 @@ powercfg -restoredefaultschemes​
 - For NVidia / Intel devices you can use the [Display Driver Uninstaller](https://www.guru3d.com/download/display-driver-uninstaller-download/) app to completely uninstall existing drivers. After that you can download and install latest official drivers from [Nvidia website](https://www.nvidia.com/download/index.aspx)
 
 ### Repair corrupted system fails
-Run following commands in Windows Terminal or Powershell
+Run following commands in Windows Terminal or Powershell as Admininstrator
 ```
 DISM.exe /Online /Cleanup-image /Restorehealth
 sfc /scannow
