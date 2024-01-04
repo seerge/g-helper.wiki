@@ -11,6 +11,9 @@ It could be that Asus services are overwriting this limit after. You may want to
 
 For some devices not every charge limit % may be working. Some models support only 80% limit, so try to set standard **80%** to be sure.
 
+### I have problems turning on Eco mode or adjusting brightness
+There is a known issue with Nvidia drivers, that don't act correctly if you shutdown/restart your laptop with GPU being disable (i.e in Eco or Optimized mode on battery). To [prevent this from happening](https://github.com/seerge/g-helper/discussions/1042) you can select ``Enable GPU on shutdown`` under ``Extra`` settings.
+
 ###  I don't see GPU modes section 
 Older models (for example G14 2020) don't support disabling GPU on hardware level, therefore GPU section makes no sense for them and will be hidden
 
