@@ -1,5 +1,7 @@
 ### How do I stop the Armoury Crate install popup appearing every time I press the M4 / Rog key?
-Stop all asus services from ``Extra`` -> ``Stop services`` or stop ``ArmouryCrateControlInterface`` under windows Services app
+Stop all asus services from ``Extra`` -> ``Stop services`` 
+
+Or stop ``ArmouryCrateControlInterface`` under windows Services app
 
 ### How does G-helper control my fan speeds?
 **It doesn't.** Your firmware / BIOS controls them in real-time. Armoury also doesn't control fans in real time anyhow.
