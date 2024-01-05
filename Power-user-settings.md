@@ -100,6 +100,18 @@ By default under the GPU section you can set up to +250/+250 for Core and Memory
   "max_gpu_memory": 1500,
 ```
 
+### Lid-close action when clamshell mode is OFF
+What to set as "lid-close" action when clamshell is being turned off (i.e. when laptop is unplugged or external monitor is disconnected)
+
+0 = Do nothing
+1 = Sleep (default)
+2 = Hibernate
+3 = Shutdown
+
+```
+"clamshell_default_lid_action" : 1,
+```
+
 ### Custom hotkey actions
 
 Select ``Custom`` next to appropriate hotkey under ``Extra`` settings and do one of the following:
