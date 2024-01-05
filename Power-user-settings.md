@@ -92,12 +92,14 @@ To change binding for Toggle App Window  to ``Ctrl + Shift + KEY``
 Where 116 is [numerical code for desired key](https://www.oreilly.com/library/view/javascript-dhtml/9780596514082/apb.html). Put 0 to completely disable this binding.
 
 
-### Higher Maximum GPU Clock / Memory Offsets
+### Higher Maximum and Minimum GPU Clock / Memory Offsets
 
 By default under the GPU section you can set up to +250/+250 for Core and Memory Clock Offset. To increase this value:
 ```
   "max_gpu_core": 300,
   "max_gpu_memory": 1500,
+  "min_gpu_core": -300,
+  "min_gpu_memory": -1500,
 ```
 
 ### Lid-close action when clamshell mode is OFF
@@ -116,8 +118,9 @@ What to set as "lid-close" action when clamshell is being turned off (i.e. when 
 
 Select ``Custom`` next to appropriate hotkey under ``Extra`` settings and do one of the following:
 
-1. To run any custom application - put a full path to exe into "action" text field, for example:
-``C:\Program Files\EA Games\Battlefield 2042\BF2042.exe``
+1. To run any custom application - put a full path to exe into ``action`` text field, preferably in quotes, for example:
+
+``"C:\Program Files\EA Games\Battlefield 2042\BF2042.exe"``
 
 2. To simulate any windows key or key-combination - put appropriate keycode(s) into the "action" field separated by space.
 For example ``0x2C`` for ``Print Screen`` or ``0x11 0xA0 0x31`` for ``Ctrl+Shift+1``
