@@ -13,6 +13,8 @@ It could be that Asus services are overwriting this limit after. You may want to
 
 For some devices not every charge limit % may be working. Some models support only 80% limit, so try to set standard **80%** to be sure.
 
+Keep in mind - after each restart, BIOS resets all settings to defaults, including charge limit. As soon as you log in and G-Helper starts it would apply charge limit again. Before app starting - your laptop may keep charging. This is normal and this is how things are.
+
 ### I have problems turning on Eco mode or adjusting brightness
 There is a known issue with Nvidia drivers, that don't act correctly if you shutdown/restart your laptop with GPU being disable (i.e in Eco or Optimized mode on battery). To [prevent this from happening](https://github.com/seerge/g-helper/discussions/1042) you can select ``Enable GPU on shutdown`` under ``Extra`` settings.
 
