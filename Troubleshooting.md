@@ -7,6 +7,14 @@ All Asus laptops have an option to do a hardware reset that can be handy sometim
 2. Press and hold the "power" button for 30-40 seconds
 3. Then boot normally (it will take a bit longer to boot)
 
+### Reinstalling Asus System Control Interface
+This "driver" is needed for both G-Helper and Armoury to work. If it's installation is damaged by some reason, you can try to reinstall it.
+
+1. Open Windows Device Manager
+2. Right click on ``System Devices`` -> ``ASUS System Control Interface v3``
+3. Click ``Uninstall Device`` and check ``Attempt to remove driver``
+4. Download latest [Asus System Control Interface](https://dlcdnets.asus.com/pub/ASUS/nb/Image/CustomComponent/ASUSSystemControlInterfaceV3/ASUSSystemControlInterfaceV3.exe) from Asus website, and install normally 
+
 ### Resetting windows power plan to defaults
 Copy and paste the command below into Windows Terminal or Powershell as Admininstrator
 ```
