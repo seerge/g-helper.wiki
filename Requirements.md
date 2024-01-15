@@ -7,7 +7,7 @@
 - If you get a warning from Windows Defender on launch (Windows Protected your PC). 
 Click ``More Info`` -> ``Run anyway``.
 
-- If you get dialog to ``Search for app in the Store``, it's another bug of Windows Defender. 
+- If you get dialog to ``Search for app in the Store``, it's a bug of Windows Defender. 
 Right click on GHelper.exe -> select ``Properties`` -> select ``Unblock checkbox``
 
 ### Requirements (mandatory)
