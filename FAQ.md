@@ -93,6 +93,9 @@ Turn OFF laptop. Press and hold the "power" button for 30-40 seconds. Then boot 
 ### Does it work with desktop computers?
 No it's an app for laptops from Asus. You can launch it on other computer as well, but only to set some settings for your Asus mouse (if you have one) 
 
+### What's the role of WinRing file?
+It's used only for (very optional) undervolting feature for AMD CPUs that support it. If you don't have AMD device or don't plan to do any undervolting, you don't need WinRing neither. This is a hardware access library / driver that is being used by many other popular applications as well, such as [UXTU](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility), [OpenRGB](https://openrgb.org/), [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), HandHeldCompanion, etc.
+
 ### What is G-helper ?
 Small and lightweight Armoury Crate alternative for Asus laptops offering almost same functionality without extra bloat and unnecessary services. Works on ROG G14, G15, G16, M16, X13, Z13, X16, TUF, Scar, Vivobook, ProArt and all other popular models.
 
