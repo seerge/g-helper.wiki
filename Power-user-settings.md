@@ -114,6 +114,17 @@ What to set as "lid-close" action when clamshell is being turned off (i.e. when 
 "clamshell_default_lid_action" : 1,
 ```
 
+### Plugged in / on battery actions delay
+
+When you plug in or unplug your device it would set last remembered performance mode, disable or enable dPGU if you have Optimized mode on and change screen refresh rate if you have display mode set to Auto
+
+If you have unstable power supply, or want to delay this automated actions, you can set a custom delay for it. Delay value is in milliseconds, so 1000 = 1 second.
+
+```
+"charger_delay" : 1000,
+```
+
+
 ### Custom hotkey actions
 
 Select ``Custom`` next to appropriate hotkey under ``Extra`` settings and do one of the following:
