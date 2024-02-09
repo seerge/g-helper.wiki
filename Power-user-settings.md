@@ -102,6 +102,19 @@ By default under the GPU section you can set up to +250/+250 for Core and Memory
   "min_gpu_memory": -1500,
 ```
 
+### Custm CPU Temp Limit
+To override minimum AMD CPU Temperature limit set :
+```
+"min_temp" : 50,
+```
+
+### Custom CPU Undervolting Limit
+To override minimum AMD CPU Undervolting value :
+```
+"min_uv" : -40,
+```
+
+
 ### Lid-close action when clamshell mode is OFF
 What to set as "lid-close" action when clamshell is being turned off (i.e. when laptop is unplugged or external monitor is disconnected)
 
