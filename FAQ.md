@@ -90,7 +90,7 @@ Check your NVidia Experience settings and make sure that you have **Whisper Mode
 All Asus laptops have an option to do a hardware reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up wifi/bt adapter if it hangs for some reason, etc.). 
 Turn OFF laptop. Press and hold the "power" button for 30-40 seconds. Then boot normally (it will take a bit longer to boot)
 
-### My RGB randomly changes color to something else
+### Backlight randomly changes color or brightness
 In newest models Windows itself can also control lightning. Make sure to go to ``Windows Settings`` -> ``Personalization`` -> ``Dynamic Lightning`` and turn it off there.
 
 ### Does it work with desktop computers?
