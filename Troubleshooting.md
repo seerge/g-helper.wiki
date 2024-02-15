@@ -16,10 +16,7 @@ This "driver" is needed for both G-Helper and Armoury to work. If it's installat
 4. Download latest [Asus System Control Interface](https://dlcdnets.asus.com/pub/ASUS/nb/Image/CustomComponent/ASUSSystemControlInterfaceV3/ASUSSystemControlInterfaceV3.exe) from Asus website, and install normally 
 
 ### Resetting windows power plan to defaults
-Copy and paste the command below into Windows Terminal or Powershell as Admininstrator
-```
-powercfg -restoredefaultschemes​
-```
+Copy and paste the command below into Windows Terminal or Powershell as Admininstrator ```powercfg -restoredefaultschemes​```
 
 ### Reinstalling GPU drivers
 - For AMD devices (including ones who use integrated graphics) you can use [AMD official cleanup utility](https://www.amd.com/en/support/kb/faq/gpu-601) to completely uninstall existing drivers from safe mode. After that you can download and install latest official drivers from [AMD website](https://www.amd.com/en/support)
