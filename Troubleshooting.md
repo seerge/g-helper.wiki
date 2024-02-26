@@ -30,3 +30,17 @@ Run following commands in Windows Terminal or Powershell as Admininstrator
 DISM.exe /Online /Cleanup-image /Restorehealth
 sfc /scannow
 ```
+
+### Rebuilding WMI repository
+
+If application refuses to run at all, it could be that you have corrupt WMI in Windows. You may do following steps in order to rebuild it.
+
+1. Click Start -> Type CMD -> Right click on CMD from the result -> Click Run as Administrator
+2. Type the command ‘net stop winmgmt’ and press enter
+3. Leave the command prompt open and click Start and type system32 -> Open the folder system32 from the result pane
+4. From the system32 folder open Wbem and look for the folder Repository
+5. Right click on Repository and click rename
+6. Change the folder name from Repository to Repository.old
+7. Switch back to command prompt and type net start winmgmt and hit enter to execute
+8. Close all the windows and reboot the computer and now try opening the system information
+
