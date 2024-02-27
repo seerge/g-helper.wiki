@@ -95,6 +95,9 @@ Turn OFF laptop. Press and hold the "power" button for 30-40 seconds. Then boot 
 ### Backlight randomly changes color or brightness
 In newest models Windows itself can also control lightning. Make sure to go to ``Windows Settings`` -> ``Personalization`` -> ``Dynamic Lightning`` and turn it off there.
 
+### How do I control noise cancelling ?
+On most new models, you can control noise cancelling settings via **Realtek Audio Console** app
+
 ### Does it work with desktop computers?
 No it's an app for laptops from Asus. You can launch it on other computer as well, but only to set some settings for your Asus mouse (if you have one) 
 
