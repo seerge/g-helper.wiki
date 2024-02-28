@@ -16,18 +16,18 @@ EXPLANATION: In order to allow IRPM Mon run, you need to disable Secure Boot in 
 2. In popup window select ``Device`` tab, enter ``\\.\irpmndrv`` there and click OK
 ![Screenshot 2024-02-25 223521](https://github.com/seerge/g-helper/assets/5920850/d4e73b32-4a98-444e-8a62-d6a36fa8c2ab)
 
-3. Go to ``Action`` -> ``Drivers and Devices`` and scroll down to ``Driver/ATKWMIACPIIO``
-![Screenshot 2024-02-25 223549](https://github.com/seerge/g-helper/assets/5920850/17dad9e5-b70c-4ddd-bbf4-056d9e854601)
+3. Go to ``Action`` -> ``Select Drivers and Devices`` and scroll down to ``Driver/ATKWMIACPIIO`` AND ``Driver/ATKACPI``
+![Screenshot 2024-02-28 112328](https://github.com/seerge/g-helper/assets/5920850/fdbe6640-6fc9-4e24-ad91-b5b13c91695a)
 
-4. Right click on it, and check ``Data`` (important!) and ``Hook`` to it. Under IRP column (on the right) select only ``DeviceControl`` checkbox.
-![Screenshot 2024-02-25 223556](https://github.com/seerge/g-helper/assets/5920850/c2ea21fd-a96d-46d1-b9e5-133a9176ff15)
+4. Right click on them, and check ``Data`` (important!) and ``Hooked``. Under IRP column (on the right) select only ``DeviceControl`` checkbox.
+![Screenshot 2024-02-28 112345](https://github.com/seerge/g-helper/assets/5920850/4df1cec2-7ab8-4e17-9e5c-ff3e19f29f7b)
 
 5. Under ``Request`` -> ``Filters`` create a new filter with this params
 
 Type : **IRP**, Column : **DeviceName**, Contains : **ATKACPI**, Action : **INCLUDE**. Click ``ADD`` and ``APPLY`` (important)
 ![Screenshot 2024-02-25 224105](https://github.com/seerge/g-helper/assets/5920850/d8669633-fed5-4658-bff2-f31e8e1d7032)
 
-6. Under ``Monitoring`` select ``Capture Packets``. You should see some requests coming from AC (or any other app)
+6. Under ``Monitoring`` select ``Capture Events``. You should see some requests coming from AC (or any other app)
 ![Screenshot 2024-02-25 224135](https://github.com/seerge/g-helper/assets/5920850/f9d1534f-1d4b-4264-aab2-51cb166ecb85)
 
 By double clicking on packets, you should see ``Hexer`` tab containing actual data payload that app sends
