@@ -7,7 +7,7 @@ Quick manual on how to monitor, what specifically AC sends to the device
 3. Download and IRPMon application install https://github.com/MartinDrab/IRPMon/releases
 4. Reboot 
 
-EXPLANATION: In order to allow IRPM Mon run, you need to disable Secure Boot in BIOS. But with secure boot disabled, your windows bitlocker also won't work, so you need to turn off Bitlocker beforehand as well
+_EXPLANATION: In order to allow IRPM Mon run, you need to disable Secure Boot in BIOS. But with secure boot disabled, your windows bitlocker also won't work, so you need to turn off Bitlocker beforehand as well_
 
 ### Setting up IRPMon
 
