@@ -127,6 +127,11 @@ What to set as "lid-close" action when clamshell is being turned off (i.e. when 
 "clamshell_default_lid_action" : 1,
 ```
 
+### Force last used GPU mode (i.e. Standard or Eco) on app start / restart
+```
+"gpu_mode_force_set" : 1,
+```
+
 ### Plugged in / on battery actions delay
 
 When you plug in or unplug your device it would set last remembered performance mode, disable or enable dPGU if you have Optimized mode on and change screen refresh rate if you have display mode set to Auto
