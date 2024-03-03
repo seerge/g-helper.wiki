@@ -1,4 +1,4 @@
-Quick manual on how to monitor, what specifically AC sends to the device
+Quick manual on how to monitor, what specifically AC or other Asus app sends to the device
 
 ### Preparation
 
