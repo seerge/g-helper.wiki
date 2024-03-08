@@ -8,6 +8,9 @@ Or stop ``ArmouryCrateControlInterface`` under windows Services app
 
 What G-helper can do - is (optionally) set a custom fan profile to the current performance mode consisting of 8 pairs of temperature + fan speed % via the same endpoint Armoury seems to use. How it will be interpreted - is still up to the firmware.
 
+### Backlight doesn't change color or stays blue
+In newest models Windows itself can also control lightning. Make sure to go to ``Windows Settings`` -> ``Personalization`` -> ``Dynamic Lightning`` and turn it off there.
+
 ### Battery charge limiter is not working
 It could be that Asus services are overwriting this limit after. You may want to stop them by clicking "Stop" in the Asus Services section (under Extra). 
 For some devices not every charge limit % may be working. Some models support only 80% limit, so try to set standard **80%** to be sure.
@@ -91,9 +94,6 @@ Check your NVidia Experience settings and make sure that you have **Whisper Mode
 ### How do I do a hardware reset on a laptop?
 All Asus laptops have an option to do a hardware reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up wifi/bt adapter if it hangs for some reason, etc.). 
 Turn OFF laptop. Press and hold the "power" button for 30-40 seconds. Then boot normally (it will take a bit longer to boot)
-
-### Backlight randomly changes color or brightness
-In newest models Windows itself can also control lightning. Make sure to go to ``Windows Settings`` -> ``Personalization`` -> ``Dynamic Lightning`` and turn it off there.
 
 ### How do I control noise cancelling ?
 On most new models, you can control noise cancelling settings via **Realtek Audio Console** app
