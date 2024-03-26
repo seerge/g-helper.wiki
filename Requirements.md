@@ -21,7 +21,7 @@ Right click on GHelper.exe -> select ``Properties`` -> select ``Unblock checkbox
 
 - It's **not recommended** to have "ASUS Smart Display Control" app running, as it will try to change refresh rates and fight with g-helper for the same function. You can safely uninstall it.
 
-- You can stop / disable unnecessary services: Go to **Extra** in the app, and press ``Stop`` in Asus Services section. To start / enable services back - click ``Start`` instead.
+- If you don't plan to use MyASUS you can stop / disable unnecessary services: Go to **Extra** in the app, and press ``Stop`` in Asus Services section. To start / enable services back - click ``Start`` instead.
 
 - It is **strongly recommended** to run app with windows default "balanced" power plan
 ![Screenshot 2023-06-09 153453](https://github.com/seerge/g-helper/assets/5920850/d1d05c53-a0bd-4207-b23a-244653f3e7df)
