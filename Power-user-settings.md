@@ -54,6 +54,12 @@ By default the app would set the last remembered RGB mode for the keyboard on ea
 "skip_aura" : 1,
 ````
 
+### Visual Modes section
+To hide and completely disable Visual modes selection
+```
+"hide_visual" : 1,
+```
+
 ### Disable OSD
 Disable app's OSD (for performance modes, keyboard backlight, etc.) 
 ```
