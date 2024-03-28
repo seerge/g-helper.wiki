@@ -56,7 +56,11 @@ You can, the only problem is that MyASUS may override the battery charge limit t
 If you have the Asus Optimization Service running, it's controlled by that service (therefore G-helper doesn't interfere and doesn't touch this function). Alternatively you can stop that service - and you can bind M3 to anything you want.
 
 ### How do I set different "Visual Modes"?
-Latest releases support Visual Modes and Color Gamuts (for models that had them in a first place). If you don't see this option available, you need to make sure to place ICC color profiles for your model into ``C:\ProgramData\ASUS\GameVisua\`` folder.
+Latest releases support Visual Modes and Color Gamuts (for models that had them in a first place). 
+
+### My display colors seem OFF even if I set Visual Mode to ``Default``
+Make sure to turn off windows setting ``System -> Display -> Advanced Display -> Automatically Manage Color for Apps``
+![Screenshot 2024-03-28 130325](https://github.com/seerge/g-helper/assets/5920850/fbe254cc-3126-4202-b02f-be86d7910fa3)
 
 ### Can I overclock Nvidia GPU core / memory? 
 Make sure that your dGPU is enabled (i.e. it's not in Eco mode). Open Fans + Power section and adjust core / memory clock offsets. They work the same as in armoury's manual mode. Please keep in mind that (unfortunately) you need admin permissions for that, and the app will ask you for them. (*)
