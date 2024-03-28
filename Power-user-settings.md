@@ -26,7 +26,7 @@ Where ``mode = 0 (balanced), 1 (turbo), 2 (silent)``
 Example (for default windows "balanced" power plan):
 ```
 "scheme_0": "381b4222-f694-41f0-9685-ff5bb260df2e",
-"scheme_1": "381b4222-f694-41f0-9685-ff5bb260df2e",
+"scheme_1": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
 "scheme_2": "381b4222-f694-41f0-9685-ff5bb260df2e",
 ```
 
