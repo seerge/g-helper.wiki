@@ -13,6 +13,8 @@ How it will be interpreted - is still up to the firmware.
 ### Backlight doesn't change color or stays blue
 In newest models Windows itself can also control lightning. Make sure to go to ``Windows Settings`` -> ``Personalization`` -> ``Dynamic Lightning`` and turn it off there.
 
+If you have white-only backlight and you can't change backlight mode, try to set color to pure RED
+
 ### Battery charge limiter is not working
 It could be that Asus services are overwriting this limit after. You may want to stop them by clicking "Stop" in the Asus Services section (under Extra). 
 For some devices not every charge limit % may be working. Some models support only 80% limit, so try to set standard **80%** to be sure.
