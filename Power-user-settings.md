@@ -54,6 +54,13 @@ By default the app would set the last remembered RGB mode for the keyboard on ea
 "skip_aura" : 1,
 ````
 
+### Ambient mode refresh frequency
+Custom refresh interval for Ambient keyboard backlight mode. Default is 300ms
+
+```
+"aura_refresh" : 300,
+```
+
 ### Visual Modes section
 To hide and completely disable Visual modes selection
 ```
