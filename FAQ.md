@@ -57,6 +57,9 @@ You can, the only problem is that MyASUS may override the battery charge limit t
 ### How do I set Mute Microphone to M3?
 If you have the Asus Optimization Service running, it's controlled by that service (therefore G-helper doesn't interfere and doesn't touch this function). Alternatively you can stop that service - and you can bind M3 to anything you want.
 
+### How do I disable Win key?
+Press  ``FN + WIN``
+
 ### How do I set different "Visual Modes"?
 Latest releases support Visual Modes and Color Gamuts (for models that had them in a first place). 
 
