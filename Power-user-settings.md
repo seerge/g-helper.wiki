@@ -23,7 +23,14 @@ You can manually assign a custom power plan GUID to each mode.
 Format is following : ``"scheme_<mode>" : "GUID" ``
 Where ``mode = 0 (balanced), 1 (turbo), 2 (silent)``
 
-Example (for default windows "balanced" power plan):
+GUIDs of windows power plans
+
+- Balanced (default, what you always have in windows ``381b4222-f694-41f0-9685-ff5bb260df2e``
+- High Performance ``8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c``
+- Ultimate Performance ``e9a42b02-d5df-448d-aa00-03f14749eb61``
+
+Example - Balanced and Silent mode will use default "Balanced" power plan and Turbo mode will use "High Performance" :
+
 ```
 "scheme_0": "381b4222-f694-41f0-9685-ff5bb260df2e",
 "scheme_1": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
