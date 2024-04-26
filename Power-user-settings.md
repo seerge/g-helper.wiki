@@ -29,7 +29,9 @@ GUIDs of windows power plans
 - High Performance ``8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c``
 - Ultimate Performance ``e9a42b02-d5df-448d-aa00-03f14749eb61``
 
-Example - Balanced and Silent mode will use default "Balanced" power plan and Turbo mode will use "High Performance" :
+**Example Config** 
+- Balanced and Silent mode will use default "Balanced" power plan
+- Turbo mode will use "High Performance" :
 
 ```
 "scheme_0": "381b4222-f694-41f0-9685-ff5bb260df2e",
