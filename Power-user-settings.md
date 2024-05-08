@@ -7,8 +7,7 @@
 
 _Make sure to keep json structure (i.e. not to break it with extra or missing commas, etc.) or the app will fail to read it and will just recreate an empty config instead.
 
-Easiest way to do so - is to add new lines to the beginning of the file
-_
+Easiest way to do so - is to add new lines to the beginning of the file_
 
 ### Manual app language setting
 
