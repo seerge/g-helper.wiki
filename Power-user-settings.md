@@ -126,7 +126,7 @@ By default under the GPU section you can set up to +250/+250 for Core and Memory
   "min_gpu_memory": -1500,
 ```
 
-### Custm CPU Temp Limit
+### Custom CPU Temp Limit
 To override minimum AMD CPU Temperature limit set :
 ```
 "min_temp" : 50,
