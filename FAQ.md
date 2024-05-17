@@ -22,7 +22,6 @@ For some devices not every charge limit % may be working. Some models support on
 Keep in mind - after each restart, BIOS resets all settings to defaults, including charge limit. As soon as you log in and G-Helper starts it would apply charge limit again. Before app starting - your laptop may keep charging. This is normal and this is how things are.
 
 To make G-Helper to start and set battery limit before you log in. Please turn on ``Settings -> Account -> Sign-In options`` : ``Use my sign-in info automatically `` in Windows Settings
-![Screenshot 2024-02-15 163037](https://github.com/seerge/g-helper/assets/5920850/61d95a97-b4c0-4dc0-99a0-2d9d9df396f7)
 
 ### I have problems turning on Eco mode or adjusting brightness
 There is a known issue with Nvidia drivers, that don't act correctly if you shutdown/restart your laptop with GPU being disable (i.e in Eco or Optimized mode on battery). To [prevent this from happening](https://github.com/seerge/g-helper/discussions/1042) you can select ``Enable GPU on shutdown`` under ``Extra`` settings.
