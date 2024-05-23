@@ -64,7 +64,6 @@ Latest releases support Visual Modes and Color Gamuts (for models that had them 
 
 ### My display colors seem OFF even if I set Visual Mode to ``Default``
 Make sure to turn off windows setting ``System -> Display -> Advanced Display -> Automatically Manage Color for Apps``
-![Screenshot 2024-03-28 130325](https://github.com/seerge/g-helper/assets/5920850/fbe254cc-3126-4202-b02f-be86d7910fa3)
 
 ### Can I overclock Nvidia GPU core / memory? 
 Make sure that your dGPU is enabled (i.e. it's not in Eco mode). Open Fans + Power section and adjust core / memory clock offsets. They work the same as in armoury's manual mode. Please keep in mind that (unfortunately) you need admin permissions for that, and the app will ask you for them. (*)
