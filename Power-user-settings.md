@@ -151,6 +151,11 @@ What to set as "lid-close" action when clamshell is being turned off (i.e. when 
 "clamshell_default_lid_action" : 1,
 ```
 
+### Make Stop / Start services button under ``Extra`` also stop AC services next to MyASUS
+```
+"stop_ac" : 1,
+```
+
 ### Force last used GPU mode (i.e. Standard or Eco) on app start / restart
 ```
 "gpu_mode_force_set" : 1,
