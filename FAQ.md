@@ -75,8 +75,10 @@ Due to the way the Core Clock offset works for the GPU. When you increase clock 
 
 ![Undervolting](https://github.com/seerge/g-helper/assets/5920850/6cadd219-fa92-4260-8bae-cb24c284b8cf)
 
-### Windows Defender marks app as malware / virus
-False positives from Windows Defender (or any other similar system that uses machine learning for detection) is possible as the application is not digitally signed with a certificate. You can always download a version below or compile the app by yourself. All application sources are open and can be monitored from A to Z :)
+### Windows Defender or any other antivirus marks app as malware / virus
+False positives from Windows Defender (or any other similar system that uses machine learning for detection) is possible as the application is not digitally signed with a certificate. You can always download a version below or compile the app by yourself. 
+
+All application sources are open and can be monitored from A to Z. Application is assembled directly on GitHub from this sources using GitHub actions.
 
 ### Where can I find app settings or logs ?
 You can find them under the ``%AppData%\GHelper`` folder. Please include them when posting a new bug-report or issue.
