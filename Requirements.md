@@ -4,7 +4,7 @@
 2. Unzip to a folder of your choice _(don't run exe from zip directly, as windows will put it into temp folder and delete after)_
 3. Run **GHelper.exe**
 
-- If you get a warning from Windows Defender on launch (Windows Protected your PC). 
+- If you get a warning from Windows on launch (Windows Protected your PC). 
 Click ``More Info`` -> ``Run anyway``.
 
 - If you get dialog to ``Search for app in the Store``, it's a bug of Windows Defender. 
