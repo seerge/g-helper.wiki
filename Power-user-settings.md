@@ -171,6 +171,24 @@ If you have unstable power supply, or want to delay this automated actions, you 
 "charger_delay" : 1000,
 ```
 
+### AnimeMatrix Startup, Shutdown and Sleep animations
+
+**Sleep** animation. ``0`` - BannerSwipe, ``1`` - Starfield (default)
+```
+"matrix_sleep" : 0,
+```
+
+**Startup** animation. ``0`` - GlitchConstruction, ``1`` - StaticEmergence (default)
+```
+"matrix_startup" : 0,
+```
+
+**Shutdown** animation. ``0`` - GlitchOut, ``1`` - SeeYa (default)
+```
+"matrix_shutdown" : 0,
+```
+
+
 
 ### Custom hotkey actions
 
