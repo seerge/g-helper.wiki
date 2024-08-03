@@ -188,7 +188,14 @@ If you have unstable power supply, or want to delay this automated actions, you 
 "matrix_shutdown" : 0,
 ```
 
+### Custom Matrix Clock time and date formats
+```
+"matrix_time" : "HH:mm",
+"matrix_date" : "yy.MM.dd",
+```
 
+It uses standard C# date and time formatting, so you can customize it to your needs
+https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings
 
 ### Custom hotkey actions
 
