@@ -1,11 +1,13 @@
 _NOTE: This section is not related to G-Helper anyhow, but since people often come to this repository asking about general problems with their laptops I have listed the most frequent troubleshooting advice that I can give._
 
-### Hardware reset / CMOS reset
+### Hardware reset / EC reset
 Most of Asus laptops have an option to do a hardware reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up wifi/bt adapter if it has hanged for some reason, etc.). 
 
 1. Turn OFF laptop
 2. Press and hold the "power" button for 30-40 seconds
 3. Then boot normally (it will take a bit longer to boot)
+
+https://www.asus.com/support/faq/1050239/
 
 ### Reinstalling Asus System Control Interface
 This "driver" is needed for both G-Helper and Armoury to work. If it's installation is damaged by some reason, you can try to reinstall it.
