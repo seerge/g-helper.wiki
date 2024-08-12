@@ -1,6 +1,6 @@
 _NOTE: This section is not related to G-Helper anyhow, but since people often come to this repository asking about general problems with their laptops I have listed the most frequent troubleshooting advice that I can give._
 
-### Hardware reset / EC reset
+### Hard reset / Embedded Controller (EC) reset
 Most of Asus laptops have an option to do a hardware reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up wifi/bt adapter if it has hanged for some reason, etc.). 
 
 1. Turn OFF laptop
