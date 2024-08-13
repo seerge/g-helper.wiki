@@ -20,6 +20,7 @@ This "driver" is needed for both G-Helper and Armoury to work. If it's installat
 https://www.asus.com/support/faq/1044851/
 
 ### Resetting windows power plan to defaults
+
 Copy and paste the command below into Windows Terminal or Powershell as Admininstrator. 
 **Avoid adding extra spaces in the end!**
 
