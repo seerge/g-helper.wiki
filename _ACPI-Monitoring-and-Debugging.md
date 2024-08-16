@@ -34,9 +34,9 @@ By double clicking on packets, you should see ``Hexer`` tab containing actual da
 
 ### Capturing
 
-1. Launch AC and in UI prepare to perform action you want to monitor. For example go to Manual mode
+1. Launch AC (or MyASUS, ProART app, etc) and in UI prepare to perform action you want to monitor. For example go to Manual mode
 2. In IRPMmon, select ``Monitoring`` -> Start capturing and Clear everything (AC could be quite spammy with data)
-3. Quickly alt-tab to AC and perform your action - i.e. click Apply on Manual mode
+3. Quickly alt-tab to AC (or MyASUS, ProART app, etc) and perform your action - i.e. click Apply on Manual mode
 4. In IRPMon - Stop Capturing and save captured data as a log via ``Action`` -> ``Save``
 
 
