@@ -8,9 +8,7 @@ Or stop ``ArmouryCrateControlInterface`` under windows Services app
 
 What G-helper can do - is (optionally) set a custom fan profile to the current performance mode consisting of 8 pairs of temperature + fan speed % via the same endpoint Armoury uses when sets custom fan profile in it's Manual mode.
 
-How it will be interpreted - is still up to the firmware.
-
-If you don't like how firmware controls fans, you can try [Experimental build with a manual fan control](https://github.com/seerge/g-helper/discussions/2272)
+How it will be interpreted - is still up to the firmware. If you don't like how firmware controls fans, you can try [Experimental build with a manual fan control](https://github.com/seerge/g-helper/discussions/2272)
 
 ### Backlight doesn't change color or stays blue
 In newest models Windows itself can also control lightning. Make sure to go to ``Windows Settings`` -> ``Personalization`` -> ``Dynamic Lightning`` and turn it off there.
