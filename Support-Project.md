@@ -1,6 +1,6 @@
 G-Helper is a free application, but it still costs a lot of resources and time to write, support, and distribute it. 
 
-The continued payments of users is what allows G-Helper to be available for free today. If you find this program useful, please consider making a contribution via Paypal, Credit Card, WeChatPay or Alipay. 
+The continued payments of users is what allows G-Helper to be available for free today. If you find this program useful, **please consider making a contribution via Paypal, Credit Card, WeChatPay or Alipay. **
 
 It will help to make G-Helper even better!
 
