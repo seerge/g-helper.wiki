@@ -12,7 +12,7 @@ Right click on GHelper.exe -> select ``Properties`` -> select ``Unblock checkbox
 
 ### Requirements (mandatory)
 
-- [Microsoft .NET 8](https://download.visualstudio.microsoft.com/download/pr/bb581716-4cca-466e-9857-512e2371734b/5fe261422a7305171866fd7812d0976f/windowsdesktop-runtime-8.0.7-win-x64.exe)
+- [Microsoft .NET 8](https://download.visualstudio.microsoft.com/download/pr/907765b0-2bf8-494e-93aa-5ef9553c5d68/a9308dc010617e6716c0e6abd53b05ce/windowsdesktop-runtime-8.0.8-win-x64.exe)
 - [Asus System Control Interface](https://dlcdnets.asus.com/pub/ASUS/nb/Image/CustomComponent/ASUSSystemControlInterfaceV3/ASUSSystemControlInterfaceV3.exe) (most probably you have it already)
 
 ### Recommendations (optional)
