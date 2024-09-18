@@ -151,6 +151,11 @@ What to set as "lid-close" action when clamshell is being turned off (i.e. when 
 "clamshell_default_lid_action" : 1,
 ```
 
+### Save and auto-set Flicker-Free Dimming level for plugged in / on battery cases
+```
+"save_dimming" : 1,
+```
+
 ### Make Stop / Start services button under ``Extra`` also stop AC services next to MyASUS
 ```
 "stop_ac" : 1,
