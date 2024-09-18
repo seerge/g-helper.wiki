@@ -23,6 +23,10 @@ Keep in mind - after each restart, BIOS resets all settings to defaults, includi
 
 To make G-Helper to start and set battery limit before you log in. Please turn on ``Settings -> Account -> Sign-In options`` : ``Use my sign-in info automatically `` in Windows Settings
 
+### How do Visual Modes and Color Gamuts work
+G-Helper runs a utility called `AsusSplendid` (part of Asus System Control Interface package) to set Visual Modes and Color Gamuts. 
+If Visual Modes or Color Gamuts don't seem to work - you can try to manually delete `C:\ProgramData\ASUS\GameVisual` folder containing color profiles. Then restart G-Helper so it can spot missing profiles and offer you to download them again.
+
 ### I have problems turning on Eco mode or adjusting brightness
 There is a known issue with Nvidia drivers, that don't act correctly if you shutdown/restart your laptop with GPU being disable (i.e in Eco or Optimized mode on battery). To [prevent this from happening](https://github.com/seerge/g-helper/discussions/1042) you can select ``Enable GPU on shutdown`` under ``Extra`` settings.
 
