@@ -175,6 +175,11 @@ If you have unstable power supply, or want to delay this automated actions, you 
 ```
 "charger_delay" : 1000,
 ```
+### Slash Lighting sleep animation on lid-close
+If you want to replace standard animation with a blinking "sleep" animation when lid is closed
+```
+"slash_sleep" : 1,
+```
 
 ### AnimeMatrix Startup, Shutdown and Sleep animations
 
