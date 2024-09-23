@@ -4,9 +4,9 @@ Stop all asus services from ``Extra`` -> ``Stop services``
 Or stop ``ArmouryCrateControlInterface`` under windows Services app
 
 ### How does G-helper control my fan speeds?
-**It doesn't and can't control your fans**. Your firmware / BIOS controls them in real-time. Armoury also doesn't control fans in real time anyhow.
+**It doesn't and can't control your fans**. Firmware / BIOS controls them in real-time. Armoury also doesn't control fans in real time anyhow.
 
-What G-helper can do - is (optionally) set a custom fan profile to the current performance mode consisting of 8 pairs of temperature + fan speed % via the same endpoint Armoury uses when sets custom fan profile in it's Manual mode.
+What G-helper can do - is (optionally) set a custom fan profile to the current performance mode via the same endpoint Armoury uses in Manual mode.
 
 How it will be interpreted - is still up to the firmware. If you don't like how firmware controls fans, you can try [Experimental build with a manual fan control](https://github.com/seerge/g-helper/discussions/2272)
 
