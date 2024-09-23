@@ -1,7 +1,5 @@
 ### How do I stop the Armoury Crate install popup appearing every time I press the M4 / Rog key?
-Stop all asus services from ``Extra`` -> ``Stop services`` 
-
-Or stop ``ArmouryCrateControlInterface`` under windows Services app
+Stop all asus services from ``Extra`` -> ``Stop services``. Or stop ``ArmouryCrateControlInterface`` under windows Services app
 
 ### How does G-helper control my fan speeds?
 **It doesn't and can't control your fans**. Firmware / BIOS controls them in real-time. Armoury also doesn't control fans in real time anyhow.
@@ -60,9 +58,6 @@ If you have the Asus Optimization Service running, it's controlled by that servi
 ### How do I disable Win key?
 Press  ``FN + WIN``
 
-### How do I set different "Visual Modes"?
-Latest releases support Visual Modes and Color Gamuts (for models that had them in a first place). 
-
 ### My display colors seem OFF even if I set Visual Mode to ``Default``
 Make sure to turn off windows setting ``System -> Display -> Advanced Display -> Automatically Manage Color for Apps``
 
@@ -94,18 +89,14 @@ favorite performance mode (for example balanced) and clicking "Factory defaults"
 ### Can I undervolt my CPU ?
 Currently you can undervolt AMD CPUs. If your model supports that - you will see an undervolting slider under ``Fans+Power -> Advanced``. If you don't see a slider there, it means your CPU doesn't support undervolting. Full list of models that support that [can be found here](https://github.com/seerge/g-helper/discussions/736)
 
-### My GPU refuses to disable/enable
-It seems to be an issue in older BIOS versions. As [users report](https://github.com/seerge/g-helper/issues/680) - latest BIOS 312 (installable via MyASUS or G-Helper -> Updates) resolves all issues :) So please update.
-
 ### I have G15 2022 and my GPU refuses to disable/enable or my fans misbehave
-G15 2022 is known to have a notoriously bugged BIOS. Multiple users have reported that problems can be solved by rolling back to a [previous BIOS 311 from Asus Support website](https://rog.asus.com/nl/laptops/rog-zephyrus/rog-zephyrus-g15-2022-series/helpdesk_bios/).
+G15 2022 is known to have a notoriously bugged BIOS. Multiple users have reported that problems can be solved by rolling back to a [previous BIOS from Asus Support website](https://rog.asus.com/nl/laptops/rog-zephyrus/rog-zephyrus-g15-2022-series/helpdesk_bios/).
 
 ### I have uninstalled Armoury and my GPU performance is lower than it was
 Check your NVidia Experience settings and make sure that you have **Whisper Mode** set to ``OFF``. Also you can go to reset all settings ``Nvidia Control panel -> Manage 3D Settings -> Reset to defaults``
 
 ### How do I do a hardware reset on a laptop?
-All Asus laptops have an option to do a hardware reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up wifi/bt adapter if it hangs for some reason, etc.). 
-Turn OFF laptop. Press and hold the "power" button for 30-40 seconds. Then boot normally (it will take a bit longer to boot)
+All Asus laptops have an option to do a hardware reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up WIFI/BT adapter if it hangs for some reason, etc.). Turn OFF laptop. Press and hold the "power" button for 30-40 seconds. Then boot normally (it will take a bit longer to boot)
 
 ### How do I control noise cancelling ?
 On most new models, you can control noise cancelling settings via **Realtek Audio Console** app
@@ -117,10 +108,9 @@ No it's an app for laptops from Asus. You can launch it on other computer as wel
 It's used only for (very optional) undervolting feature for AMD CPUs that support it. If you don't have AMD device or don't plan to do any undervolting, you don't need WinRing neither. This is a hardware access library / driver that is being used by many other popular applications as well, such as [UXTU](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility), [OpenRGB](https://openrgb.org/), [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), HandHeldCompanion, etc.
 
 ### How to build app from sources
-1. Make sure you have latest Visual Studio installed with C# and .NET7 SDK
+1. Make sure you have latest Visual Studio installed with C# and .NET SDK
 2. Checkout sources from official repository https://github.com/seerge/g-helper
 3. Do Build -> Publish
 
 ### What is G-helper ?
 Small and lightweight Armoury Crate alternative for Asus laptops offering almost same functionality without extra bloat and unnecessary services. Works on ROG G14, G15, G16, M16, X13, Z13, X16, TUF, Scar, Vivobook, ProArt and all other popular models.
-
