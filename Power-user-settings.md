@@ -175,6 +175,13 @@ If you have unstable power supply, or want to delay this automated actions, you 
 ```
 "charger_delay" : 1000,
 ```
+
+### Slash Lighting - custom pattern
+You can replace `Static` mode for Slash Lighting with a custom pattern set in a format of byte-sequence. Default setting is all white.
+```
+"slash_custom" : "FF-FF-FF-FF-FF-FF-FF",
+```
+
 ### Slash Lighting sleep animation on lid-close
 If you want to replace standard animation with a blinking "sleep" animation when lid is closed
 ```
