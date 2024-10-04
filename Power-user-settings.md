@@ -90,11 +90,18 @@ To disable automatic touchpad toggling when laptop enters / leaves tablet mode
 "disable_tablet": 1,
 ```
 
-### Extra Keybindings 
-- ``Ctrl + Shift + F5`` / ``Ctrl + Shift + Alt + F5``  - Toggle Performance Modes
-- ``Ctrl + Shift + F12`` - Open G-Helper window 
+### Disable Extra Keybindings 
 - ``Ctrl + M1 / M2`` - Screen brightness Down / Up
 - ``Shift + M1 / M2`` - Backlight brightness Down / Up
+- ``Ctrl + Shift + F20`` - Mute Microphone
+- ``Ctrl + Shift + Alt + F13`` - Toggle Display Refresh Rate
+- ``Ctrl + Shift + Alt + F14`` - Eco GPU Mode
+- ``Ctrl + Shift + Alt + F15`` - Standard GPU Mode
+- ``Ctrl + Shift + Alt + F16`` - Silent
+- ``Ctrl + Shift + Alt + F17`` - Balanced
+- ``Ctrl + Shift + Alt + F18`` - Turbo
+- ``Ctrl + Shift + Alt + F19`` - Custom 1 (if exists)
+- ``Ctrl + Shift + Alt + F20`` - Custom 2 (if exists)
 
 If you don't want this bindings to work you can add 
 ```
