@@ -163,6 +163,15 @@ What to set as "lid-close" action when clamshell is being turned off (i.e. when 
 "save_dimming" : 1,
 ```
 
+### Override min / max refresh rate buttons
+To override minimum (60hz) and maximum (auto-detected) refresh rate button values
+
+```
+"min_rate": 90,
+"max_rate": 144,
+```
+
+
 ### Make Stop / Start services button under ``Extra`` also stop AC services next to MyASUS
 ```
 "stop_ac" : 1,
