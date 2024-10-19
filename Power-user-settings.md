@@ -166,6 +166,8 @@ What to set as "lid-close" action when clamshell is being turned off (i.e. when 
 ### Override min / max refresh rate buttons
 To override minimum (60hz) and maximum (auto-detected) refresh rate button values
 
+(_this does not introduce new refresh rates, your system need to support them in a first place_)
+
 ```
 "min_rate": 90,
 "max_rate": 144,
