@@ -52,7 +52,7 @@ Open "Event Viewer" from the start menu, go to Windows Logs -> Application and c
 ### Can I use the MyASUS app along with G-Helper?
 You can, the only problem is that MyASUS may override the battery charge limit that you set before. My advice in such a situation would be to set the same limit (i.e. 80%) in both MyASUS and G-Helper.
 
-### What services can be stopped from Extra settings?
+### What services can be stopped from the Extra settings?
 - ArmouryCrateControlInterface
 - AsHidService
 - ASUSOptimization
