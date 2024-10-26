@@ -52,6 +52,20 @@ Open "Event Viewer" from the start menu, go to Windows Logs -> Application and c
 ### Can I use the MyASUS app along with G-Helper?
 You can, the only problem is that MyASUS may override the battery charge limit that you set before. My advice in such a situation would be to set the same limit (i.e. 80%) in both MyASUS and G-Helper.
 
+### What services can be stopped from Extra settings?
+- ArmouryCrateControlInterface
+- AsHidService
+- ASUSOptimization
+- AsusAppService
+- ASUSLinkNear
+- ASUSLinkRemote
+- ASUSSoftwareManager
+- ASUSLiveUpdateAgent
+- ASUSSwitch
+- ASUSSystemAnalysis
+- ASUSSystemDiagnosis
+- AsusCertService
+
 ### How do I set Mute Microphone to M3?
 If you have the Asus Optimization Service running, it's controlled by that service (therefore G-helper doesn't interfere and doesn't touch this function). Alternatively you can stop that service - and you can bind M3 to anything you want.
 
