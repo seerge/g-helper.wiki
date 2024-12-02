@@ -194,6 +194,12 @@ If you have unstable power supply, or want to delay this automated actions, you 
 "charger_delay" : 1000,
 ```
 
+### Disable mode switching on plugged in / unplugged events
+
+```
+"disable_power_event": 1,
+```
+
 ### Slash Lighting - custom pattern
 You can replace `Static` mode for Slash Lighting with a custom pattern set in a format of byte-sequence. Default setting is all white.
 ```
