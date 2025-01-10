@@ -200,6 +200,11 @@ If you have unstable power supply, or want to delay this automated actions, you 
 "disable_power_event": 1,
 ```
 
+### Disable windows "Power Mode" changes
+```
+"skip_powermode": 1,
+```
+
 ### Slash Lighting - custom pattern
 You can replace `Static` mode for Slash Lighting with a custom pattern set in a format of byte-sequence. Default setting is all white.
 ```
