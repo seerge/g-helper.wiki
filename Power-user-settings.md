@@ -193,6 +193,11 @@ To override minimum (60hz) and maximum (auto-detected) refresh rate button value
 "gpu_mode_force_set" : 1,
 ```
 
+### Re-apply performance mode each time dGPU is disabled or enabled
+```
+"mode_reapply" : 1,
+```
+
 ### Plugged in / on battery actions delay
 
 When you plug in or unplug your device it would set last remembered performance mode, disable or enable dPGU if you have Optimized mode on and change screen refresh rate if you have display mode set to Auto
