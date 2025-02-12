@@ -50,7 +50,7 @@ Please check the system tray for a ``(G)`` icon. By default Windows is keen to h
 Open "Event Viewer" from the start menu, go to Windows Logs -> Application and check for recent Errors mentioning G-Helper. If you see one - please post a [new issue](https://github.com/seerge/g-helper/issues) with all details from this error.
 
 ### Can I use the MyASUS app along with G-Helper?
-You can, the only problem is that MyASUS may override the battery charge limit that you set before. My advice in such a situation would be to set the same limit (i.e. 80%) in both MyASUS and G-Helper.
+You can, however MyASUS may override the battery charge limit that you set before. My advice in such a situation would be to set the same limit (i.e. 80%) in both MyASUS and G-Helper.
 
 ### What services can be stopped from the Extra settings?
 - ArmouryCrateControlInterface
