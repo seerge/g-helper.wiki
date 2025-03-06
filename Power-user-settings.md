@@ -132,6 +132,16 @@ To change binding for Toggle App Window  to ``Ctrl + Shift + KEY``
 Where 116 is [numerical code for desired key](https://www.oreilly.com/library/view/javascript-dhtml/9780596514082/apb.html). Put 0 to completely disable this binding.
 
 
+### Keybinding modifier keys
+
+By default most of keybindings are using either ``Ctrl + Shift`` or ``Ctrl + Shift + Alt`` keys. 
+They can be changed to any combo of the following keys : "win", "control", "alt", "shift"
+
+```
+  "modifier_keybind": "win-control",
+  "modifier_keybind_alt" : "win-control-alt",
+```
+
 ### Higher Maximum and Minimum GPU Clock / Memory Offsets
 
 By default under the GPU section you can set up to +250/+250 for Core and Memory Clock Offset. To increase this value:
