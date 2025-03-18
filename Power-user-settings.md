@@ -89,6 +89,14 @@ To adjust default colors for RGB Heatmap mode
 "color_hot": "#FF0000",
 ```
 
+### Colors for GPU Backlight mode
+To adjust default colors for GPU Backlight mode
+```
+"color_eco": "#008000",
+"color_standard": "#FFFF00",
+"color_ultimate": "#FF0000",
+```
+
 ### Visual Modes section
 To hide and completely disable Visual modes selection
 ```
