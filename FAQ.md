@@ -72,6 +72,9 @@ If you have the Asus Optimization Service running, it's controlled by that servi
 ### How do I disable Win key?
 Press  ``FN + WIN``
 
+### My hotkeys don't work
+You must have either G-Heper running in system tray (so don't `Quit` it) or Asus Optimization service (if you prefer that) for most of the Fn-keys to work.
+
 ### My display colors seem OFF even if I set Visual Mode to ``Default``
 Make sure to turn off windows setting ``System -> Display -> Advanced Display -> Automatically Manage Color for Apps``
 
