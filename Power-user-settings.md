@@ -214,6 +214,12 @@ To override minimum (60hz) and maximum (auto-detected) refresh rate button value
 "stop_ac" : 1,
 ```
 
+### Restart NV Container Service every time GPU is enabled
+This can help if brightness controls don't work in Standard mode
+```
+"nv_restart": 1,
+```
+
 ### Force last used GPU mode (i.e. Standard or Eco) on app start / restart
 ```
 "gpu_mode_force_set" : 1,
