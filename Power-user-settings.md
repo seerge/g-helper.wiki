@@ -179,6 +179,10 @@ To override minimum AMD CPU Undervolting value :
 ```
 "min_uv" : -40,
 ```
+To override maximum AMD CPU Overvolting value :
+```
+"max_uv" : 20,
+```
 
 
 ### Lid-close action when clamshell mode is OFF
