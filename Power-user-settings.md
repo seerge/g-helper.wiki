@@ -175,13 +175,16 @@ To override minimum AMD CPU Temperature limit set :
 ```
 
 ### Custom CPU Undervolting Limit
-To override minimum AMD CPU Undervolting value :
+To override minimum (or maximum) AMD CPU Undervolting / Overvolting values:
 ```
 "min_uv" : -40,
+"max_uv" : 0,
 ```
-To override maximum AMD CPU Overvolting value :
+
+To override minimum (or maximum) AMD iGPU Undervolting / Overvolting values:
 ```
-"max_uv" : 20,
+"min_igpu_uv" : -40,
+"max_igpu_uv" : 0,
 ```
 
 
