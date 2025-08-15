@@ -19,6 +19,16 @@ Some models support only 80% limit, so try to set exactly **80%** to be sure.
 
 After restart, BIOS resets all settings to defaults, including charge limit. As soon as you log in and G-Helper starts it would apply charge limit again. Before app starting - your laptop may keep charging. This is normal and this is how things are.
 
+### I have a Strix model, and after using AC Uninstaller my macro-keys are mixed up
+Recent Armoury Crate Uninstaller app seem to incorrectly "reset" (mix up) macro keys action when running.
+
+If you have used that - just do a [EC-reset](https://www.asus.com/support/faq/1050239/) to reset all keys to defaults.
+- Turn OFF laptop
+
+- Press and hold the "power" button for 30-40 seconds
+
+- Then boot normally (it will take a bit longer to boot)
+
 ### How do Visual Modes and Color Gamuts work
 Visual Modes and Color Gamuts are handled by `AsusSplendid.exe` (part of Asus System Control Interface package) that G-Helper runs under the hood. If Visual Modes or Color Gamuts don't seem to work - you can try to manually delete `C:\ProgramData\ASUS\GameVisual` folder containing color profiles. Then restart G-Helper so it can spot missing profiles and offer you to download them again.
 
