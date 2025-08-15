@@ -24,9 +24,7 @@ Recent Armoury Crate Uninstaller app seem to incorrectly "reset" (mix up) macro 
 
 If you have used that - just do a [EC-reset](https://www.asus.com/support/faq/1050239/) to reset all keys to defaults.
 - Turn OFF laptop
-
 - Press and hold the "power" button for 30-40 seconds
-
 - Then boot normally (it will take a bit longer to boot)
 
 ### How do Visual Modes and Color Gamuts work
