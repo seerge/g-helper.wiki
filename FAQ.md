@@ -109,7 +109,7 @@ Open the app, and uncheck and check again "run on startup". If it still doesn't 
 
 ### How do I uninstall G-helper?
 G-helper is a single exe, and it doesn't install anything in the system. To remove it - you can simply delete exe :) 
-- If you have set custom fan profiles or power limits but want to reset to defaults - selecting your 
+- If you have set custom fan profiles or power limits but want to reset to defaults - select your 
 favorite performance mode (for example `Balanced`) and click `Fans + Power` -> `Factory defaults`. Most devices reset settings to defaults reboot anyway.
 - If you have disabled dGPU with `Eco` mode, but want it to be enabled - don't forget to set `Standard`
 
