@@ -107,19 +107,8 @@ You can find them under the ``%AppData%\GHelper`` folder. Please include them wh
 ### App refuses to run on startup or runs without any icon in tray on startup
 Open the app, and uncheck and check again "run on startup". If it still doesn't help (for some reason), you can try to manually edit the "GHelper" task in Windows Task Scheduler, and add a couple of seconds delay to start.
 
-### How do I uninstall G-helper?
-G-helper is a single exe, and it doesn't install anything in the system. To remove it - you can simply delete exe :) 
-- If you have stopped MyASUS services via `Extra` settings, you may want to start them again.
-- If you have set custom fan profiles or power limits but want to reset to defaults - select your 
-favorite performance mode (for example `Balanced`) and click `Fans + Power` -> `Factory defaults`.
-_*Most devices reset settings to defaults on reboot anyway._
-- If you have disabled dGPU with `Eco` mode, but want it to be enabled - don't forget to set `Standard`
-
 ### Can I undervolt my CPU ?
 Currently you can undervolt AMD CPUs. If your model supports that - you will see an undervolting slider under ``Fans+Power -> Advanced``. If you don't see a slider there, it means your CPU doesn't support undervolting. Full list of models that support that [can be found here](https://github.com/seerge/g-helper/discussions/736)
-
-### I have G15 2022 and my GPU refuses to disable/enable or my fans misbehave
-G15 2022 is known to have a notoriously bugged BIOS. Multiple users have reported that problems can be solved by rolling back to a [previous BIOS from Asus Support website](https://rog.asus.com/nl/laptops/rog-zephyrus/rog-zephyrus-g15-2022-series/helpdesk_bios/).
 
 ### I have uninstalled Armoury and my GPU performance is lower than it was
 Check your NVidia Experience settings and make sure that you have **Whisper Mode** set to ``OFF``. Also you can go to reset all settings ``Nvidia Control panel -> Manage 3D Settings -> Reset to defaults``
@@ -130,9 +119,6 @@ All Asus laptops have an option to do a hardware reset that can be handy sometim
 ### How do I control noise cancelling ?
 On most new models, you can control noise cancelling settings via **Realtek Audio Console** app
 
-### Does it work with desktop computers?
-No it's an app for laptops from Asus. You can launch it on other computer as well, but only to set some settings for your Asus mouse (if you have one) 
-
 ### What's the role of WinRing file?
 It's used only for (very optional) undervolting feature or temp limit for AMD CPUs that support it. If you don't have AMD device or don't plan to do any undervolting, you don't need WinRing neither. This is a hardware access library / driver that is being used by many other popular applications as well, such as [UXTU](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility), [OpenRGB](https://openrgb.org/), [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), [HandHeldCompanion](https://github.com/Valkirie/HandheldCompanion), etc.
 
@@ -141,5 +127,13 @@ It's used only for (very optional) undervolting feature or temp limit for AMD CP
 2. Checkout sources from official repository https://github.com/seerge/g-helper
 3. Do Build -> Publish
 
-### What is G-helper ?
-Small and lightweight Armoury Crate alternative for Asus laptops offering almost same functionality without extra bloat and unnecessary services. Works on ROG G14, G15, G16, M16, X13, Z13, X16, TUF, Scar, Vivobook, ProArt and all other popular models.
+### Does it work with desktop computers?
+No it's an app for laptops from Asus. You can launch it on other computer as well, but only to set some settings for your Asus mouse (if you have one) 
+
+### How do I uninstall G-helper?
+G-helper is a single exe, and it doesn't install anything in the system. To remove it - you can simply delete exe :) 
+- If you have stopped MyASUS services via `Extra` settings, you may want to start them again.
+- If you have set custom fan profiles or power limits but want to reset to defaults - select your 
+favorite performance mode (for example `Balanced`) and click `Fans + Power` -> `Factory defaults`.
+_*Most devices reset settings to defaults on reboot anyway._
+- If you have disabled dGPU with `Eco` mode, but want it to be enabled - don't forget to set `Standard`
