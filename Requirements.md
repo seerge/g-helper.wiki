@@ -4,12 +4,6 @@
 2. Unzip to a folder of your choice _(don't run exe from zip directly, as windows will put it into temp folder and delete after)_
 3. Run **GHelper.exe**
 
-- If you get a warning from Windows on launch (Windows Protected your PC). 
-Click ``More Info`` -> ``Run anyway``.
-
-- If you get dialog to ``Search for app in the Store``, it's a bug of Windows Defender. 
-Right click on GHelper.exe -> select ``Properties`` -> select ``Unblock checkbox``
-
 ### Requirements (mandatory)
 
 - [Microsoft .NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.19-windows-x64-installer)
