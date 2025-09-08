@@ -1,6 +1,6 @@
 _NOTE: This section is not related to G-Helper anyhow, but since people often come to this repository asking about general problems with their laptops I have listed the most frequent troubleshooting advice that I can give._
 
-### Make sure that windows Energy Saver is OFF for gaming / heavy use
+### Make sure to turn OFF windows Energy Saver for gaming / heavy use
 Click on windows tray icon (next to clock), set `Energy Saver` to `OFF`
 
 ### Hard reset / Embedded Controller (EC) reset
