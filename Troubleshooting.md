@@ -34,6 +34,8 @@ Copy and paste the command below into Windows Terminal or Powershell as Adminins
 
 - For NVidia / Intel devices you can use the [Display Driver Uninstaller](https://www.guru3d.com/download/display-driver-uninstaller-download/) app to completely uninstall existing drivers. After that you can download and install latest official drivers from [Nvidia website](https://www.nvidia.com/download/index.aspx)
 
+** It's better to use DDU in windows safe mode, and disable windows Drive Encryption prior to rebooting into safe mode, to avoid resetting windows PIN**
+
 ### Repair corrupted system files
 Run following commands in Windows Terminal or Powershell as Admininstrator
 ```
