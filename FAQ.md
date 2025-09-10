@@ -132,7 +132,7 @@ No it's an app for laptops from Asus. You can launch it on other computer as wel
 
 ### How do I uninstall G-helper?
 G-helper is a single exe, and it doesn't install anything in the system. To remove it - you can simply delete exe :) 
-- If you have stopped MyASUS services via `Extra` settings, you may want to start them again.
+- If you have stopped MyASUS services via `Extra` settings, you may want to start them again or just run MyASUS and start them there.
 - If you have set custom fan profiles or power limits but want to reset to defaults - select your 
 favorite performance mode (for example `Balanced`) and click `Fans + Power` -> `Factory defaults`.
 _*Most devices reset settings to defaults on reboot anyway._
