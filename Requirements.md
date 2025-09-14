@@ -1,7 +1,9 @@
 ### How to Install G-Helper?
 
-G-Helper is a portable app and doesn't require any installation.
-Just [**download app**](https://github.com/seerge/g-helper/releases/latest/download/GHelper.exe) and run it
+G-Helper is a portable app and does not require installation.
+Just [**download the app**](https://github.com/seerge/g-helper/releases/latest/download/GHelper.exe) and run it.
+
+_* If you downloaded the ZIP file, extract it to a folder of your choice._
 
 ### Requirements (mandatory)
 
