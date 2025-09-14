@@ -7,7 +7,7 @@ _* If you downloaded the ZIP file, extract it to a folder of your choice._
 
 ### Requirements (mandatory)
 
-- [Microsoft .NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.19-windows-x64-installer)
+- [Microsoft .NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.20-windows-x64-installer)
 - [Asus System Control Interface](https://dlcdnets.asus.com/pub/ASUS/nb/Image/CustomComponent/ASUSSystemControlInterfaceV3/ASUSSystemControlInterfaceV3.exe) (most probably you have it already)
 
 ### Recommendations (optional)
