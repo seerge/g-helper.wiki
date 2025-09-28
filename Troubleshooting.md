@@ -31,7 +31,7 @@ Copy and paste the command below into Windows Terminal or Powershell as Adminins
 
 ## Disable Link State Power Management
 This can help if NVidia GPU acts strange after going into sleep or waking up
-<img width="762" height="932" alt="Screenshot 2025-09-20 161503" src="https://github.com/user-attachments/assets/dbf40d28-c7c4-4a66-8e32-47f50b182465" />
+<img width="762" src="https://github.com/user-attachments/assets/dbf40d28-c7c4-4a66-8e32-47f50b182465" />
 
 ## Reinstalling GPU drivers
 - For AMD devices (including ones who use integrated graphics) you can use [AMD official cleanup utility](https://www.amd.com/en/resources/support-articles/faqs/GPU-601.html) to completely uninstall existing drivers from safe mode. After that you can download and install latest official drivers from [AMD website](https://www.amd.com/en/support/download/drivers.html)
