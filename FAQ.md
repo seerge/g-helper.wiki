@@ -120,7 +120,7 @@ All Asus laptops have an option to do a hardware reset that can be handy sometim
 On most new models, you can control noise cancelling settings via **[Realtek Audio Console](https://apps.microsoft.com/detail/9p2b8mcsvpln)** app
 
 ### What's the role of WinRing file?
-It's used only for (very optional) undervolting feature or temp limit for AMD CPUs that support it. If you don't have AMD device or don't plan to do any undervolting, you don't need WinRing neither. This is a hardware access library / driver that is being used by many other popular applications as well, such as [UXTU](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility), [OpenRGB](https://openrgb.org/), [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), [HandHeldCompanion](https://github.com/Valkirie/HandheldCompanion), etc.
+It's used only for (very optional) undervolting feature or temp limit for AMD CPUs that support it. If you don't have AMD device or don't plan to do any undervolting, you don't need WinRing neither. This is a hardware access library / driver that is being used by many other popular applications as well, such as [UXTU](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility), [OpenRGB](https://openrgb.org/), [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), [HandHeldCompanion](https://github.com/Valkirie/HandheldCompanion), etc. Also please note the recent changes in a way [Windows Defender sees WinRing](https://support.microsoft.com/en-us/windows/microsoft-defender-antivirus-alert-vulnerabledriver-winnt-winring0-eb057830-d77b-41a2-9a34-015a5d203c42).
 
 ### How to build app from sources
 1. Make sure you have latest Visual Studio installed with C# and .NET SDK
