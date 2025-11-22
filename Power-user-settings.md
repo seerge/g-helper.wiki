@@ -72,6 +72,12 @@ Custom refresh interval for Ambient keyboard backlight mode. Default is 300ms
 "aura_refresh" : 300,
 ```
 
+### Limit maximum backlight brightness level
+
+```
+"max_brightness": 1,
+```
+
 ### Temperatures and Colors for Heatmap mode
 To adjust default  emperature stages for blue / green / yellow and red colors in RGB Heatmap mode
 ```
