@@ -78,6 +78,13 @@ Custom refresh interval for Ambient keyboard backlight mode. Default is 300ms
 "max_brightness": 1,
 ```
 
+### Hide unsupported RGB modes
+For models that exist in both RGB and non-RGB editions, you can hide unsupported backlight modes
+
+```
+"no_rgb": 1,
+```
+
 ### Temperatures and Colors for Heatmap mode
 To adjust default  emperature stages for blue / green / yellow and red colors in RGB Heatmap mode
 ```
