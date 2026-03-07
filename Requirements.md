@@ -12,7 +12,7 @@ _* If you downloaded the ZIP file - extract it to a folder of your choice._
 
 ### Recommendations (optional)
 
-- It's **not recommended** to use the app in combination with Armoury Crate services, because they adjust the same settings. You can uninstall it using <a href="https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/Armoury_Crate_Uninstall_Tool.zip" rel="noreferrer">Armoury Crate Uninstall Tool</a>. Just in case, you can always install it back later.
+- It's **not recommended** to use the app in combination with Armoury Crate services, because they adjust the same settings. You can uninstall it using [Armoury Crate Uninstall Tool](https://href.li/?https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/Armoury_Crate_Uninstall_Tool.zip). Just in case, you can always install it back later.
 
 - It's **not recommended** to have "ASUS Smart Display Control" app running, as it will try to change refresh rates and fight with g-helper for the same function. You can safely uninstall it.
 
