@@ -18,7 +18,7 @@ This "driver" is needed for both G-Helper and Armoury to work. If it's installat
 1. Open Windows Device Manager
 2. Right click on ``System Devices`` -> ``ASUS System Control Interface v3``
 3. Click ``Uninstall Device`` and check ``Attempt to remove driver``
-4. Download latest [Asus System Control Interface](https://dlcdnets.asus.com/pub/ASUS/nb/Image/CustomComponent/ASUSSystemControlInterfaceV3/ASUSSystemControlInterfaceV3.exe) from Asus website, and install normally 
+4. Download latest [Asus System Control Interface](https://href.li/?https://dlcdnets.asus.com/pub/ASUS/nb/Image/CustomComponent/ASUSSystemControlInterfaceV3/ASUSSystemControlInterfaceV3.exe) from Asus website, and install normally 
 
 https://www.asus.com/support/faq/1044851/
 
