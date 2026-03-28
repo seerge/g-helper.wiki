@@ -6,7 +6,7 @@ Click on windows tray icon (next to clock), set `Energy Saver` to `OFF`
 ## Hard reset / Embedded Controller (EC) reset
 Most of Asus laptops have an option to do a hard reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up wifi/bt adapter if it has hanged for some reason, etc.). 
 
-1. Turn OFF laptop and unplug it from charger
+1. Turn OFF laptop 
 2. Press and hold the "power" button for 30-40 seconds
 3. Then boot normally (it will take a bit longer to boot)
 
