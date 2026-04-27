@@ -11,8 +11,6 @@ How it will be interpreted - is still up to the firmware. If you don't like how 
 ### Backlight doesn't change color or stays blue
 In newest models Windows itself can also control lightning. Make sure to go to ``Windows Settings`` -> ``Personalization`` -> ``Dynamic Lightning`` and turn it off there.
 
-If you have white-only backlight and you can't change backlight mode, try to set color to pure RED
-
 ### Battery charge limiter is not working
 It could be that Asus services are overwriting this limit after. You can stop them from `Extra` settings by clicking `Stop` button.
 Some models support only 80% limit, so try to set exactly **80%** to be sure.
@@ -34,19 +32,16 @@ Visual Modes and Color Gamuts are handled by `AsusSplendid.exe` (part of Asus Sy
 There is a known issue with Nvidia drivers, that don't act correctly if you shutdown/restart your laptop with GPU being disable (i.e in Eco or Optimized mode on battery). To [prevent this from happening](https://github.com/seerge/g-helper/discussions/1042) you can select ``Enable GPU on shutdown`` under ``Extra`` settings.
 
 ###  I don't see GPU modes section 
-Older models (for example G14 2020) don't support disabling GPU on hardware level, therefore GPU section makes no sense for them and will be hidden
+If your device does not support option to disable GPU (Eco mode) or toggle MUX switch (Ultimate mode), you won't see this modes.
 
-### Why is Ultimate GPU mode not available on my laptop?
-Ultimate mode is supported (by hardware) only on 2022+ models
-
-### Should I apply custom power limits (PPT) and fan curves?
-You don't have to, it's purely optional. From my experience built in (in BIOS) performance modes work well. Limit your power or apply custom fan curves only if you have issues. As soon as you click Apply in the ``Fans + Power`` section BIOS will consider your fan curve as "custom"! (no matter if you modified it or not)
+### Should I apply custom power limits or fan curves?
+You don't have to, it's purely optional. From my experience built in (in BIOS) performance modes work well. Limit your power or apply custom fan curves only if you trying to achieve something, like reduce heat. As soon as you click Apply in the ``Fans + Power`` section BIOS will consider your fan curve as "custom"(!) no matter if you modified it or not.
 
 ### How do I change fan % to fan RPM?
 Click on them
 
 ### When I try to apply a custom fan curve I get "BIOS rejected fan curve"
-TUF models from 2021 and older don't support custom fan curves at all. Most probably you didn't have them in the Armoury as well?
+Older or more basic models don't support custom fan curves at all. If you didn't have an option to set custom settings in Asus software - you won't have it here as well.
 
 ### I don't see a GPU temperature in G-helper
 Most probably either you are using Eco / Optimized mode and your dGPU is simply off, or your windows has put the dGPU into sleep to preserve power. 
@@ -55,7 +50,7 @@ Most probably either you are using Eco / Optimized mode and your dGPU is simply 
 Please check the system tray for a ``(G)`` icon. By default Windows is keen to hide all icons, so you may need to click ``^`` to see them all. I would advise to right click on Taskbar select TaskBar Settings -> Other System Tray icons -> Mark G-Helper to be always ON.
 
 ### App crashes or doesn't work properly
-Open "Event Viewer" from the start menu, go to Windows Logs -> Application and check for recent Errors mentioning G-Helper. If you see one - please post a [new issue](https://github.com/seerge/g-helper/issues) with all details from this error.
+Open windows `Event Viewer` from the start menu, go to `Windows Logs -> Application` and check for recent Errors mentioning GHelper.exe. If you see one - please post a [new issue](https://github.com/seerge/g-helper/issues) with all details from this error.
 
 ### Can I use the MyASUS app along with G-Helper?
 You can, however MyASUS may override the battery charge limit that you set before. My advice in such a situation would be to set the same limit (i.e. 80%) in both MyASUS and G-Helper.
@@ -97,9 +92,7 @@ Due to the way the Core Clock offset works for the GPU. When you increase clock 
 ![Undervolting](https://github.com/seerge/g-helper/assets/5920850/6cadd219-fa92-4260-8bae-cb24c284b8cf)
 
 ### Windows Defender or any other antivirus marks app as malware / virus
-False positives from Windows Defender (or any other similar system that uses machine learning for detection) is possible as the application is not digitally signed with a certificate. You can always download a version below or compile the app by yourself. 
-
-All application sources are open and can be monitored from A to Z. Application is assembled directly on GitHub from this sources using GitHub actions.
+False positives from Windows Defender (or any other similar system that uses machine learning for detection) can happen at random. You can always download a version below or compile the app by yourself. All application sources are open and can be monitored from A to Z. Application is assembled directly on GitHub from this sources using GitHub actions.
 
 ### Where can I find app settings or logs ?
 You can find them under the ``%AppData%\GHelper`` folder. Please include them when posting a new bug-report or issue.
@@ -112,9 +105,6 @@ Currently you can undervolt AMD CPUs. If your model supports that - you will see
 
 ### I have uninstalled Armoury and my GPU performance is lower than it was
 Check your NVidia Experience settings and make sure that you have **Whisper Mode** set to ``OFF``. Also you can go to reset all settings ``Nvidia Control panel -> Manage 3D Settings -> Reset to defaults``
-
-### How do I do a hardware reset on a laptop?
-All Asus laptops have an option to do a hardware reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up WIFI/BT adapter if it hangs for some reason, etc.). Turn OFF laptop. Press and hold the "power" button for 30-40 seconds. Then boot normally (it will take a bit longer to boot)
 
 ### How do I control noise cancelling ?
 On most new models, you can control noise cancelling settings via **[Realtek Audio Console](https://apps.microsoft.com/detail/9p2b8mcsvpln)** app
