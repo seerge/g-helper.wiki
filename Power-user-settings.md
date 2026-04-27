@@ -327,4 +327,5 @@ For example ``0x2C`` for ``Print Screen`` or ``0x11 0xA0 0x31`` for ``Ctrl+Shift
 
 Full list of keycodes https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes
 
-![Screenshot 2023-07-17 192155](https://github.com/seerge/g-helper/assets/5920850/e450e124-1589-4787-bce8-7c37ffe72fbd)
+<img width="2364" height="1772" alt="Screenshot 2026-04-27 110752" src="https://github.com/user-attachments/assets/4a3a0d51-d94d-4eb0-a2be-abfedb5a4d0c" />
+
