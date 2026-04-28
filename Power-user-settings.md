@@ -148,12 +148,12 @@ If you don't want this bindings to work you can add
 
 ### Toggle Performance Mode or Toggle App Window key binding
 
-To change binding for Toggle Performance Modes forward / backward to ``Ctrl + Shift + KEY`` / ``Ctrl + Shift + Alt + KEY``
+To change binding for Toggle Performance Modes forward / backward from `Ctrl + Shift + F5` / `Ctrl + Shift + Alt + F5` to ``Ctrl + Shift + KEY`` / ``Ctrl + Shift + Alt + KEY``
 ```
 "keybind_profile": 116,
 ``` 
 
-To change binding for Toggle App Window  to ``Ctrl + Shift + KEY``
+To change binding for Toggle App Window from `Ctrl + Shift + F12` to ``Ctrl + Shift + KEY``
 ```
 "keybind_app": 123,
 ``` 
