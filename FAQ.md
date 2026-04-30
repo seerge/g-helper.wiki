@@ -1,5 +1,5 @@
-### How do I stop the Armoury Crate install popup appearing every time I press the M4 / Rog key?
-Stop all asus services from ``Extra`` -> ``Stop services``. Or stop ``ArmouryCrateControlInterface`` under windows Services app
+### How do I stop the Armoury Crate install popup appearing?
+Stop all asus services from ``Extra`` -> ``Stop services``
 
 ### How does G-helper control my fan speeds?
 **It doesn't and can't control your fans**. Firmware / BIOS controls them in real-time. Armoury also doesn't control fans in real time anyhow.
@@ -29,10 +29,10 @@ If you have used that - just do a [EC-reset](https://www.asus.com/support/faq/10
 Visual Modes and Color Gamuts are handled by `AsusSplendid.exe` (part of Asus System Control Interface package) that G-Helper runs under the hood. If Visual Modes or Color Gamuts don't seem to work - you can try to manually delete `C:\ProgramData\ASUS\GameVisual` folder containing color profiles. Then restart G-Helper so it can spot missing profiles and offer you to download them again.
 
 ### I have problems turning on Eco mode or adjusting brightness
-There is a known issue with Nvidia drivers, that don't act correctly if you shutdown/restart your laptop with GPU being disable (i.e in Eco or Optimized mode on battery). To [prevent this from happening](https://github.com/seerge/g-helper/discussions/1042) you can select ``Enable GPU on shutdown`` under ``Extra`` settings.
+There is a known issue with Nvidia drivers, that don't act correctly if you shutdown/restart your laptop with GPU being disable (i.e in Eco or Optimized mode on battery). To [prevent this from happening](https://github.com/seerge/g-helper/discussions/1042) you can select ``Start/Stop Nvidia services`` under ``Extra`` settings.
 
 ###  I don't see GPU modes section 
-If your device does not support option to disable GPU (Eco mode) or toggle MUX switch (Ultimate mode), you won't see this modes.
+If your device does not support option to disable GPU (Eco mode) or toggle MUX switch (Ultimate mode) - you won't see this modes.
 
 ### Should I apply custom power limits or fan curves?
 You don't have to, it's purely optional. From my experience built in (in BIOS) performance modes work well. Limit your power or apply custom fan curves only if you trying to achieve something, like reduce heat. As soon as you click Apply in the ``Fans + Power`` section BIOS will consider your fan curve as "custom"(!) no matter if you modified it or not.
@@ -73,7 +73,7 @@ You can, however MyASUS may override the battery charge limit that you set befor
 If you have the Asus Optimization Service running, it's controlled by that service (therefore G-helper doesn't interfere and doesn't touch this function). Alternatively you can stop that service - and you can bind M3 to anything you want.
 
 ### How do I disable Win key?
-Press  ``FN + WIN``
+Press ``FN + WIN``
 
 ### My hotkeys don't work
 You must have either G-Heper running in system tray (so don't `Quit` it) or Asus Optimization service (if you prefer that) for most of the Fn-keys to work.
@@ -82,7 +82,7 @@ You must have either G-Heper running in system tray (so don't `Quit` it) or Asus
 Make sure to turn off windows setting ``System -> Display -> Advanced Display -> Automatically Manage Color for Apps``
 
 ### Can I overclock Nvidia GPU core / memory? 
-Make sure that your dGPU is enabled (i.e. it's not in Eco mode). Open Fans + Power section and adjust core / memory clock offsets. They work the same as in armoury's manual mode. Please keep in mind that (unfortunately) you need admin permissions for that, and the app will ask you for them. (*)
+Make sure that your dGPU is enabled (i.e. it's not in Eco mode). Open Fans + Power section and adjust core / memory clock offsets. They work the same as in Armoury's Manual mode. Please keep in mind that (unfortunately) you need admin permissions for that, and the app will ask you for them. (*)
 
 ### How to Undervolt GPU
 Due to the way the Core Clock offset works for the GPU. When you increase clock offset you undervolt it at the same time (see picture)
@@ -110,9 +110,9 @@ Check your NVidia Experience settings and make sure that you have **Whisper Mode
 On most new models, you can control noise cancelling settings via **[Realtek Audio Console](https://apps.microsoft.com/detail/9p2b8mcsvpln)** app
 
 ### What's the role of WinRing file?
-It was used only for (very optional) undervolting feature or temp limit for AMD CPUs that support it. If you don't have AMD device or don't plan to do any undervolting, you don't need WinRing neither. This is a hardware access library / driver that is being used by many other popular applications as well, such as [UXTU](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility), [OpenRGB](https://openrgb.org/), [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), [HandHeldCompanion](https://github.com/Valkirie/HandheldCompanion), etc. Also please note the recent changes in a way [Windows Defender sees WinRing](https://support.microsoft.com/en-us/windows/microsoft-defender-antivirus-alert-vulnerabledriver-winnt-winring0-eb057830-d77b-41a2-9a34-015a5d203c42).
+It's not needed anymore. Latest app release has [migrated to PawnIO driver.](https://github.com/seerge/g-helper/discussions/5210)
 
-Latest app release has [migrated to PawnIO driver.](https://github.com/seerge/g-helper/discussions/5210)
+It was used only for (very optional) undervolting feature or temp limit for AMD CPUs that support it. If you don't have AMD device or don't plan to do any undervolting, you don't need WinRing neither. This is a hardware access library / driver that is being used by many other popular applications as well, such as [UXTU](https://github.com/JamesCJ60/Universal-x86-Tuning-Utility), [OpenRGB](https://openrgb.org/), [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), [HandHeldCompanion](https://github.com/Valkirie/HandheldCompanion), etc. Also please note the recent changes in a way [Windows Defender sees WinRing](https://support.microsoft.com/en-us/windows/microsoft-defender-antivirus-alert-vulnerabledriver-winnt-winring0-eb057830-d77b-41a2-9a34-015a5d203c42).
 
 ### How to build app from sources
 1. Make sure you have latest Visual Studio installed with C# and .NET SDK
