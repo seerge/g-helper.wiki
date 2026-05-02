@@ -17,6 +17,9 @@ Some models support only 80% limit, so try to set exactly **80%** to be sure.
 
 After restart, BIOS resets all settings to defaults, including charge limit. As soon as you log in and G-Helper starts it would apply charge limit again. Before app starting - your laptop may keep charging. This is normal and this is how things are.
 
+### My CPU performance is lower than in Armoury Crate
+Try to set `Fans + Power` -> `Power mode` to `High Performance plan`. It will tell windows to maximize CPU usage.
+
 ### I have a Strix model, and after using AC Uninstaller my macro-keys are mixed up
 Recent Armoury Crate Uninstaller app seem to incorrectly "reset" (mix up) macro keys action when running.
 
