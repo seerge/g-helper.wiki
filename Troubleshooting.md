@@ -1,8 +1,5 @@
 _NOTE: This section is not related to G-Helper anyhow, but since people often come to this repository asking about general problems with their laptops I have listed the most frequent troubleshooting advice that I can give._
 
-## Make sure to turn OFF windows Energy Saver for gaming or heavy use
-Click on windows tray icon (next to clock), set `Energy Saver` to `OFF`
-
 ## Hard reset / Embedded Controller (EC) reset
 Most of Asus laptops have an option to do a hard reset that can be handy sometimes. It doesn't touch your data, but resets all main hardware-related things (enables your dGPU, wakes up wifi/bt adapter if it has hanged for some reason, etc.). 
 
@@ -35,12 +32,11 @@ Copy and paste the command below into Windows Terminal or Powershell as Adminins
 - For NVidia / Intel devices you can use the [Display Driver Uninstaller](https://www.guru3d.com/download/display-driver-uninstaller-download/) app to completely uninstall existing drivers. After that you can download and install latest official drivers from [Nvidia website](https://www.nvidia.com/download/index.aspx)
 
 >[!NOTE]
->It's better to use DDU in windows safe mode, and disable windows Drive Encryption prior to rebooting into safe mode, to avoid resetting windows PIN_
+>It's better to use DDU in windows safe mode, and disable windows Drive Encryption prior to rebooting into safe mode, to avoid resetting windows PIN
 
 ## Disable Link State Power Management
 This can help if NVidia GPU acts strange after going into sleep or waking up
 <img width="762" src="https://github.com/user-attachments/assets/dbf40d28-c7c4-4a66-8e32-47f50b182465" />
-
 
 
 ## Repair corrupted system files
@@ -49,16 +45,3 @@ Run following commands in Windows Terminal or Powershell as Admininstrator
 DISM.exe /Online /Cleanup-image /Restorehealth
 sfc /scannow
 ```
-
-## Rebuilding WMI repository
-
-If application refuses to run at all, it could be that you have corrupt WMI in Windows. You may do following steps in order to rebuild it.
-
-1. Click Start -> Type CMD -> Right click on CMD from the result -> Click Run as Administrator
-2. Type the command ‘net stop winmgmt’ and press enter
-3. Leave the command prompt open and click Start and type system32 -> Open the folder system32 from the result pane
-4. From the system32 folder open Wbem and look for the folder Repository
-5. Right click on Repository and click rename
-6. Change the folder name from Repository to Repository.old
-7. Switch back to command prompt and type net start winmgmt and hit enter to execute
-8. Close all the windows and reboot the computer and now try opening the system information
