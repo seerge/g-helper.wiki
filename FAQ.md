@@ -125,6 +125,10 @@ It was used only for (very optional) undervolting feature or temp limit for AMD 
 ### Does it work with desktop computers?
 No it's an app for laptops from Asus. You can launch it on other computer as well, but only to set some settings for your Asus mouse (if you have one) 
 
+### Is it spelled GHelper, G Helper, or G-Helper?
+
+All three refer to the same app. **G-Helper** (with a hyphen) is the official spelling used on this site and in the GitHub repository. **GHelper** (no space, no hyphen) is the executable name — *GHelper.exe* — and a common shorthand. **G Helper** (with a space) is how people often type it in search. All three are correct.
+
 ### How do I uninstall G-helper?
 G-helper is a single exe, and it doesn't install anything in the system. To remove it - you can simply delete exe :) 
 - If you have stopped MyASUS services via `Extra` settings, you may want to start them again or just run MyASUS and start them there.
