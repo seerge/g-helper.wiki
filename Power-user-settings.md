@@ -245,6 +245,11 @@ This can help if brightness controls don't work in Standard mode
 "nv_restart": 1,
 ```
 
+### Enable GPU on shutdown
+```
+"shutdown_gpu" : 1,
+```
+
 ### Force last used GPU mode (i.e. Standard or Eco) on app start / restart
 ```
 "gpu_mode_force_set" : 1,
