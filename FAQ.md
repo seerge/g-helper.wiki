@@ -107,7 +107,7 @@ Open the app, and uncheck and check again "run on startup". If it still doesn't 
 Currently you can undervolt AMD CPUs. If your model supports that - you will see an undervolting slider under ``Fans+Power -> Advanced``. If you don't see a slider there, it means your CPU doesn't support undervolting. Full list of models that support that [can be found here](https://github.com/seerge/g-helper/discussions/736)
 
 ### I have uninstalled Armoury and my GPU performance is lower than it was
-Check your NVidia Experience settings and make sure that you have **Whisper Mode** set to ``OFF``. Also you can go to reset all settings ``Nvidia Control panel -> Manage 3D Settings -> Reset to defaults``
+Check your NVidia App settings and make sure that you have **Whisper Mode** set to ``OFF``. Also you can reset all settings under Nvidia App to defaults.
 
 ### How do I control noise cancelling ?
 On most new models, you can control noise cancelling settings via **[Realtek Audio Console](https://apps.microsoft.com/detail/9p2b8mcsvpln)** app
