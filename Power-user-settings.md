@@ -22,8 +22,11 @@ By default the app will use your windows language setting. But you can set langu
 
 You can manually assign a custom power plan GUID to each mode. 
 
-Format is following : ``"scheme_<mode>" : "GUID" ``
-Where ``mode = 0 (balanced), 1 (turbo), 2 (silent)``
+Format is following : `"scheme_<mode>" : "GUID" `
+Where `mode = 0 (balanced), 1 (turbo), 2 (silent)`
+
+> [!NOTE]
+>Use `"scheme_usbc_<mode>" : "GUID"` to set a separate plan applied only when on a USB-C charger.
 
 GUIDs of windows power plans
 
@@ -39,6 +42,14 @@ GUIDs of windows power plans
 "scheme_0": "381b4222-f694-41f0-9685-ff5bb260df2e",
 "scheme_1": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
 "scheme_2": "381b4222-f694-41f0-9685-ff5bb260df2e",
+```
+
+### Separate performance mode for USB-C charger
+Reme
+mber a different performance mode for a USB-C charger vs. the barrel charger (auto-applied when you connect either).
+
+```
+"usbc_profile" : 1,
 ```
 
 ### Alternative Activation for XG Mobile 6850XT
