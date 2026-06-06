@@ -191,6 +191,14 @@ By default under the GPU section you can set up to +250/+250 for Core and Memory
   "min_gpu_memory": -1500,
 ```
 
+### Reapply CPU temp limit & power on a timer
+Some AMD CPUs can silently reset the CPU temperature limit under load, so the app can reapply your temp limit and Ryzen power settings every 30 seconds on those models. 
+
+```
+"reapply_time" : 30,
+```
+
+
 ### Custom CPU Temp Limit
 To override minimum AMD CPU Temperature limit set :
 ```
