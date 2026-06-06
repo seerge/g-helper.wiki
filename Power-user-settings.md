@@ -45,8 +45,7 @@ GUIDs of windows power plans
 ```
 
 ### Separate performance mode for USB-C charger
-Reme
-mber a different performance mode for a USB-C charger vs. the barrel charger (auto-applied when you connect either).
+Remember a different performance mode for a USB-C charger vs. the barrel charger (auto-applied when you connect either).
 
 ```
 "usbc_profile" : 1,
