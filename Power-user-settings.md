@@ -168,8 +168,13 @@ To change binding for Toggle App Window from `Ctrl + Shift + F12` to ``Ctrl + Sh
 "keybind_app": 123,
 ``` 
 
-Where 116 is [numerical code for desired key](https://www.oreilly.com/library/view/javascript-dhtml/9780596514082/apb.html). Put 0 to completely disable this binding.
+To change binding for Toggle Hardware Overlay: `Ctrl + Shift + Alt + O` to `Ctrl + Shift + Alt + KEY`
+```
+"keybind_overlay": 79,
+``` 
 
+Where `NUMBER` (like 116) is [numerical code for desired key](https://www.oreilly.com/library/view/javascript-dhtml/9780596514082/apb.html). 
+Put `0` to completely disable this binding.
 
 ### Keybinding modifier keys
 
