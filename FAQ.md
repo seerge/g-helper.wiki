@@ -84,6 +84,18 @@ You must have either G-Heper running in system tray (so don't `Quit` it) or Asus
 ### My display colors seem OFF even if I set Visual Mode to ``Default``
 Make sure to turn off windows setting ``System -> Display -> Advanced Display -> Automatically Manage Color for Apps``
 
+### How do I use the default OLED pixel refresh screensaver?
+On OLED Asus laptops Windows ships a native ``OLED Care Screensaver`` that shifts pixels / runs a refresh pass on idle. G-Helper doesn't need to launch it - it's a standard Windows screensaver that runs by itself.
+
+Just set it as active in Windows:
+- Open ``Start`` -> search ``Change screen saver``
+- Pick **OLED Care Screensaver** from the dropdown
+- Set the ``Wait`` idle timer (minutes)
+
+Make sure your screen **OFF** timer (``Settings`` -> ``System`` -> ``Power`` -> ``Turn off my screen``) is **HIGHER** than the screensaver wait time - otherwise the screen turns off first and the screensaver never runs.
+
+The screensaver is located at ``C:\Windows\ASUS\ScreenSaver\OLED Care Screensaver.scr`` if it doesn't show up in the list automatically.
+
 ### Can I overclock Nvidia GPU core / memory? 
 Make sure that your dGPU is enabled (i.e. it's not in Eco mode). Open Fans + Power section and adjust core / memory clock offsets. They work the same as in Armoury's Manual mode. Please keep in mind that (unfortunately) you need admin permissions for that, and the app will ask you for them. (*)
 
