@@ -68,6 +68,12 @@ By default the app would set the UI theme from the "app" theme in Windows settin
 "ui_mode" : "windows",
 ```
 
+### Flat UI theme
+Use the older flat button and control style, without the gradient and border styling
+```
+"theme" : "flat",
+```
+
 ### Skip keyboard Aura initialisation on startup
 By default the app would set the last remembered RGB mode for the keyboard on each launch. To disable it completely 
 
@@ -130,6 +136,12 @@ To hide and completely disable Visual modes selection
 Disable app's OSD (for performance modes, keyboard backlight, etc.) 
 ```
 "disable_osd": 1,
+```
+
+### Show CPU / GPU names in overlay
+Add a column with CPU and GPU model names to the metrics overlay.
+```
+"overlay_names" : 1,
 ```
 
 ### Disable "Tablet mode" on X13/X16
