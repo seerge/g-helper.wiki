@@ -139,7 +139,7 @@ No it's an app for laptops from Asus. You can launch it on other computer as wel
 
 No - G-Helper is **Windows-only** and there is no official Linux build. It relies on the Asus System Control Interface (ACPI WMI) driver that ships with Windows, which has no direct equivalent on Linux.
 
-If you're on Linux, the [asus-linux.org](https://asus-linux.org) community maintains the right tooling for the job: **asusctl** (performance modes, fan curves, RGB) and **supergfxctl** (iGPU/dGPU switching). They're independent of G-Helper but are the proper way to control Asus laptops on Linux.
+If you're on Linux, the [asus-linux.org](https://asus-linux.org) community maintains the right tooling for the job: **asusctl**. They're independent of G-Helper but are the proper way to control Asus laptops on Linux.
 
 Any tool reusing the "G-Helper" name on Linux is not affiliated with this project.
 
