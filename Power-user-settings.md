@@ -138,10 +138,24 @@ Disable app's OSD (for performance modes, keyboard backlight, etc.)
 "disable_osd": 1,
 ```
 
-### Show CPU / GPU names in overlay
-Add a column with CPU and GPU model names to the metrics overlay.
+### Overlay customization
+
+The hardware overlay reads a few extra options that aren't in the UI. They are applied once when the overlay starts, so quit and relaunch G-Helper after editing. `overlay_names` adds a CPU/GPU model name column in every mode; the other show/hide flags only take effect in the **Complete** size mode (click the overlay to cycle modes).
+
+Colors are hex strings (`#RRGGBB`), `overlay_alpha` is the background box opacity from `0` (fully transparent) to `255` (solid black), and each `overlay_show_*` / `overlay_names` flag toggles its section (`1` on, `0` off). The values below are the defaults:
+
 ```
-"overlay_names" : 1,
+"overlay_color_cpu" : "#3CDCFF",
+"overlay_color_gpu" : "#00FF50",
+"overlay_alpha" : 128,
+"overlay_names" : 0,
+"overlay_show_fps" : 1,
+"overlay_show_temp" : 1,
+"overlay_show_fans" : 1,
+"overlay_show_chart" : 1,
+"overlay_show_power" : 1,
+"overlay_show_usage" : 1,
+"overlay_show_ram" : 1
 ```
 
 ### Disable "Tablet mode" on X13/X16
