@@ -100,11 +100,12 @@ The screensaver is located at ``C:\Windows\ASUS\ScreenSaver\OLED Care Screensave
 Make sure that your dGPU is enabled (i.e. it's not in Eco mode). Open Fans + Power section and adjust core / memory clock offsets. They work the same as in Armoury's Manual mode. Please keep in mind that (unfortunately) you need admin permissions for that, and the app will ask you for them. (*)
 
 ### How to Undervolt GPU
-Due to the way the Core Clock offset works for the GPU. When you increase clock offset you undervolt it at the same time (see picture)
-1. Increase ``Core Clock Offset`` under ``Fans + Power -> GPU`` until your 3dmark / furmark / game runs stable. Start with +100, +150, +200 ... This should make your **scores / fps better within same power** / heat as before.
-2. Set ``Core Clock Limit`` to a certain value (it really depends on application / game that you use) **to lower your power** / heat consumption
+On Nvidia GPUs the Core Clock Offset overclocks and undervolts at the same time. It lifts the GPU's whole power-to-speed curve, so you get more speed at the same power, or the same speed at less power (cooler and quieter). The Core Clock Limit then caps the top, where extra power buys almost no speed.
 
-![Undervolting](https://github.com/seerge/g-helper/assets/5920850/6cadd219-fa92-4260-8bae-cb24c284b8cf)
+![How GPU Core Clock Offset works: raising the offset lifts the whole power-to-speed curve, so you get more speed at the same power and the same speed at less power; the Clock Limit then caps the top.](https://g-helper.com/img/gpu-undervolt-curve.svg)
+
+1. Raise the ``Core Clock Offset`` under ``Fans + Power -> GPU`` until your game or benchmark stays stable (try +100, +150, +200). Same power, more speed.
+2. Set a ``Core Clock Limit`` to cap the top. Less power and heat, with little or no speed lost.
 
 ### Windows Defender or any other antivirus marks app as malware / virus
 False positives from Windows Defender (or any other similar system that uses machine learning for detection) can happen at random. You can always download a version below or compile the app by yourself. All application sources are open and can be monitored from A to Z. Application is assembled directly on GitHub from this sources using GitHub actions.
