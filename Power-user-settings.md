@@ -155,7 +155,8 @@ Colors are hex strings (`#RRGGBB`), `overlay_alpha` is the background box opacit
 "overlay_show_chart" : 1,
 "overlay_show_power" : 1,
 "overlay_show_usage" : 1,
-"overlay_show_ram" : 1
+"overlay_show_ram" : 1,
+"overlay_show_battery" : 0
 ```
 
 ### Disable "Tablet mode" on X13/X16
