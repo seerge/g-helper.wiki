@@ -138,8 +138,13 @@ Disable app's OSD (for performance modes, keyboard backlight, etc.)
 "disable_osd": 1,
 ```
 
-### Overlay customization
+### Show numeric mouse battery percentage
+Show the exact charge percentage next to the graphical battery indicator for connected mice
+```
+"mouse_battery": 1,
+```
 
+### Overlay customization
 The hardware overlay reads a few extra options that aren't in the UI. They are applied once when the overlay starts, so quit and relaunch G-Helper after editing. `overlay_names` adds a CPU/GPU model name column in every mode; the other show/hide flags only take effect in the **Complete** size mode (click the overlay to cycle modes).
 
 Colors are hex strings (`#RRGGBB`), `overlay_alpha` is the background box opacity from `0` (fully transparent) to `255` (solid black), and each `overlay_show_*` / `overlay_names` flag toggles its section (`1` on, `0` off). The values below are the defaults:
