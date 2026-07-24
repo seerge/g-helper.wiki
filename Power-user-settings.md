@@ -126,7 +126,7 @@ To adjust default colors for GPU Backlight mode
 "color_ultimate": "#FF0000",
 ```
 
-### Audio Pulse decay speed
+### Audio decay speed
 How fast backlight fades down after a beat in Audio mode. Default is 70, lower value = faster fade (100 = no fade at all)
 ```
 "audio_decay" : 70,
