@@ -261,6 +261,16 @@ To override minimum (or maximum) AMD iGPU Undervolting / Overvolting values:
 "max_igpu_uv" : 0,
 ```
 
+### Per-core CPU Undervolting
+
+To set individual AMD Curve Optimizer offsets per core instead of a single undervolt value for all cores. Values are per-core offsets in core order, positive number = negative offset. "Auto Apply" for undervolting has to be enabled, regular UV slider is ignored when this is set.
+
+Format is following : `"cpu_uv_cores_<mode>" : "values"`
+Where `mode = 0 (balanced), 1 (turbo), 2 (silent), 3+ (custom)`
+
+​```
+"cpu_uv_cores_0": "20-25-15-10-18-22-20-30-10-10-12-15-8-10-10-10",
+​```
 
 ### Lid-close action when clamshell mode is OFF
 What to set as "lid-close" action when clamshell is being turned off (i.e. when laptop is unplugged or external monitor is disconnected)
