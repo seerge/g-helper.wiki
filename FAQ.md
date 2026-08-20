@@ -34,6 +34,18 @@ Visual Modes and Color Gamuts are handled by `AsusSplendid.exe` (part of Asus Sy
 ### I have problems turning on Eco mode or adjusting brightness
 There is a known issue with Nvidia drivers, that don't act correctly if you shutdown/restart your laptop with GPU being disable (i.e in Eco or Optimized mode on battery). To [prevent this from happening](https://github.com/seerge/g-helper/discussions/1042) you can select ``Start/Stop Nvidia services`` under ``Extra`` settings.
 
+### My dGPU became "Microsoft Basic Display Adapter"
+
+If your dGPU stays disabled (in Eco mode) for a long time (15 days for Nvidia), Windows decides that device is gone for good and silently removes it together with its driver during automated disk cleanup. Next switch to Standard mode brings GPU back as ``Microsoft Basic Display Adapter`` (error 10 or 28 in Device Manager), and only reinstalling the Nvidia driver fixes it.
+
+To [prevent this from happening](https://github.com/seerge/g-helper/issues/5920) you can turn off that specific cleanup. Run in PowerShell (as admin):
+
+```
+Set-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\VolumeCaches\Device Driver Packages' -Name Autorun -Value 0
+```
+
+Alternatively - just switch to Standard mode once in a while to reset the timer.
+
 ###  I don't see GPU modes section 
 If your device does not support option to disable GPU (Eco mode) or toggle MUX switch (Ultimate mode) - you won't see this modes.
 
