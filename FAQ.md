@@ -15,7 +15,7 @@ In newest models Windows itself can also control lightning. Make sure to go to `
 It could be that Asus services are overwriting this limit after. You can stop them from `Extra` settings by clicking `Stop` button.
 Some models support only 80% limit, so try to set exactly **80%** to be sure.
 
-After restart, BIOS resets all settings to defaults, including charge limit. As soon as you log in and G-Helper starts it would apply charge limit again. Before app starting - your laptop may keep charging. This is normal and this is how things are.
+After restart, BIOS resets all settings to defaults, including charge limit. As soon as you log in and G-Helper (or Asus service) starts it would apply charge limit again. Before app starting - your laptop may keep charging. This is normal and this is how things are.
 
 ### My CPU performance is lower than in Armoury Crate
 Try to set `Fans + Power` -> `Power mode` to `High Performance plan`. It will tell windows to maximize CPU usage.
