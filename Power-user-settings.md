@@ -144,6 +144,12 @@ Disable app's OSD (for performance modes, keyboard backlight, etc.)
 "disable_osd": 1,
 ```
 
+### Disable GC on closing app windows
+​```
+"gc" : 0,
+​```
+
+
 ### Show numeric mouse battery percentage
 Show the exact charge percentage next to the graphical battery indicator for connected mice
 ```
