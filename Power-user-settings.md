@@ -156,6 +156,17 @@ Show the exact charge percentage next to the graphical battery indicator for con
 "mouse_battery": 1,
 ```
 
+### Rapid Fire delays
+
+Repeat delay in ms per button, used when a mouse button is bound to RapidFire (Toggle) or RapidFire (Hold). 0 turns that button off. Applied at the moment of binding, so re-select the RapidFire binding after changing them.
+
+```
+"mouse_rapidfire_left": 50,
+"mouse_rapidfire_right": 0,
+"mouse_rapidfire_scroll": 0,
+```
+
+
 ### Overlay customization
 The hardware overlay reads a few extra options that aren't in the UI. They are applied once when the overlay starts, so quit and relaunch G-Helper after editing. `overlay_names` adds a CPU/GPU model name column in every mode; the other show/hide flags only take effect in the **Complete** size mode (click the overlay to cycle modes).
 
