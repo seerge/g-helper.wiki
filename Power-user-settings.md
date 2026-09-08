@@ -311,6 +311,12 @@ What to set as "lid-close" action when clamshell is being turned off (i.e. when 
 "save_dimming" : 1,
 ```
 
+### Brightness change step for hotkeys
+Step in % for screen brightness and Flicker-free Dimming hotkeys. Default is 10
+```
+"brightness_step": 5,
+```
+
 ### Override min / max refresh rate buttons
 To override minimum (60hz) and maximum (auto-detected) refresh rate button values
 
