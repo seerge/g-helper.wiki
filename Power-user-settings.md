@@ -187,6 +187,12 @@ Colors are hex strings (`#RRGGBB`), `overlay_alpha` is the background box opacit
 "overlay_show_battery" : 0
 ```
 
+### Overlay only in games exclusions
+To never show overlay in specific apps (process names separated by commas without `.exe`)
+```
+"overlay_exclude": "PDFgear,anki",
+```
+
 ### Disable "Tablet mode" on X13/X16
 To disable automatic touchpad toggling when laptop enters / leaves tablet mode
 ```
